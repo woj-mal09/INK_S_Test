@@ -1,0 +1,18257 @@
+Dishwasher Manual
+
+REPAIR INSTRUCTION
+
+Dishwasher
+
+
+1 INTRODUCTION
+
+1.1 Purpose of the document.
+
+1.2 General symbols.
+
+1.3 Safety-relevant symbols.
+
+2 SAFETY.
+
+2.1 Qualifications of service technicians.
+
+2.2 Identification of danger levels.
+
+2.3 Identification of damage to property.
+
+2.4 General safety instructions.
+
+3 CONSTRUCTION AND FUNCTION
+
+
+3.1 Chapter describing design and function.9
+
+3.2 Chapter describing design and function.10
+
+3.3 Door sensor.11
+
+3.4 Door lock/Childproof lock.12
+
+3.5 Safety system.14
+
+3.6 Aquastop valve.16
+
+3.7 Water inlet valve.17
+
+3.8 Water inlet.18
+
+3.9 Water inlet.20
+
+3.10 Flow sensor.21
+
+3.11 Expansion opening.22
+
+3.12 Free flow line.23
+
+3.13 Water softening system.24
+
+3.14 Regeneration valve.26
+
+
+3.15 Low salt detection.29
+
+3.16 Filter system.30
+
+3.17 Pump sump.31
+
+3.18 Water switch.32
+
+3.19 Heating pump.33
+
+3.20 Drain pump.36
+
+3.21 Aqua sensor (optional).37
+
+3.22 Spray system.38
+
+3.23 Basket system.39
+
+3.24 Dosing assistant.47
+
+3.25 Water outlet.48
+
+3.26 Non-return valve.49
+
+3.27 Ventilation sequence.50
+
+3.28 Dispenser.51
+
+3.29 Low rinse-aid sensor.53
+
+3.30 Door springs.54
+
+3.31 Variable hinge.55
+
+3.32 Foot adjustment.56
+
+3.33 Customer settings.57
+
+3.34 Emotion light (optionally).58
+
+3.35 Info light (optional).59
+
+3.36 TimeLight (optional).60
+
+3.37 Power module.62
+
+3.38 Power cords - country versions.63
+
+3.39 Operating module piezo buttons.64
+
+3.40 Liquor reservoir.67
+
+
+4
+
+4
+
+4
+
+5
+
+6
+
+6
+
+6
+
+6
+
+7
+
+9
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 1 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.41 D-bus2 / appliance software.70
+
+3.42 Weight.71
+
+4 DIAGNOSTICS.72
+
+4.1 Malfunctions.72
+
+4.2 Result faults.73
+
+4.3 Electrical faults.84
+
+4.4 Mechanical faults.84
+
+4.5 Leaks.85
+
+4.6 Dishwasher functions / Software.86
+
+5 TEST AND REPAIR.87
+
+5.1 Testing water hardness in the appliance.87
+
+5.2 Removing/installing the appliance.88
+
+5.3 Testing/replacing the door sensor.89
+
+5.4 Testing dispenser electrically.90
+
+5.5 Checking EmotionLight (optionally).91
+
+5.6 Testing the regeneration valve electrically.92
+
+5.7 Testing water storage tank valve electrically.93
+
+5.8 Testing Aquastop valve electrically.94
+
+5.9 Testing the heating pump.95
+
+5.10 Testing the drain pump.97
+
+5.11 Testing the water points electrically.98
+
+5.12 Testing the piezo electronics.100
+
+5.13 Power cord.101
+
+5.14 Replacing feed pipe.102
+
+5.15 Smooth running pull-out rail for top basket (optional). 103
+
+155 58300000157604 ara en c-07.02.13
+
+
+5.16 Removing the worktop.104
+
+5.17 Installing optional elements in the baskets.106
+
+5.18 Installing childproof lock.Ill
+
+5.19 Replacing / resetting door lock.112
+
+5.20 Replacing side panels.113
+
+5.21 Removing outer door.115
+
+5.22 Variable hinge - installation, optional.117
+
+5.23 Replacing the dispenser.130
+
+5.24 Installing the detergent cover.132
+
+5.25 Replacing infolight.135
+
+5.26 Replacing the fascia.137
+
+5.27 Replacing the door springs.139
+
+5.28 Replacing water inlet.145
+
+5.29 Replacing flow sensor.148
+
+5.30 Replacing liquor reservoir.149
+
+5.31 Replacing the regeneration valve.151
+
+5.32 Replacing the drainage hose.153
+
+5.33 Replacing the supply hose.154
+
+5.34 Replacing the power module.156
+
+5.35 Replacing base panel and plate.159
+
+5.36 Replacing non-return valve.162
+
+5.37 Replacing the Aquasensor.164
+
+5.38 Folding down rinsing tank.165
+
+5.39 Replacing pump sump.171
+
+5.40 Replacing heating pump.173
+
+5.41 Replacing water points.176
+
+
+Seite 2 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.42 Replacing water softening system.178
+
+5.43 Replacing the drain pump.180
+
+5.44 Counterweight.181
+
+5.45 Attaching the rinsing tank.182
+
+5.46 T ransparent door.186
+
+5.47 Loading appliance software.187
+
+5.48 Technical specifications.189
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 3 von 189
+
+
+
+
+
+
+
+
+
+
+
+1
+
+
+INTRODUCTION
+
+
+1.1 Purpose of the document
+
+
+The repair instructions:
+
+► guide the service technician in troubleshooting and repairing
+domestic appliances
+
+► assist the technical storeman in deciding which spare parts are
+probably required for the repair
+
+► inform trainers and technical personnel about design, function,
+troubleshooting and repairs
+
+► as supporting documentation support the training of the technical
+personnel
+
+Apart from the repair instructions the service technician uses the
+
+following documents:
+
+► Parts list
+
+► Exploded drawing
+
+► Circuit diagrams
+
+
+The described troubleshooting and repair may be carried out a service
+technician only.
+
+These repair instructions are assigned to specific appliances and are
+valid for those appliances only.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+1.2 General symbols
+
+
+Symbol
+
+Meaning
+
+
+■
+
+
+Special information
+
+
+Seite 4 von 189
+
+
+
+
+
+
+
+
+
+
+1.3 Safety-relevant symbols
+
+
+Symbol
+
+Meaning
+
+A
+
+General warning information
+
+A
+
+Danger of electric shock
+
+A
+
+Risk of being cut
+
+A
+
+Risk of crushing
+
+A
+
+Hot surfaces
+
+
+Risk of explosion
+
+A
+
+Strong magnetic field
+
+
+Non-ionising radiation
+
+
+155 58300000157604 ara en c- 07.02.13
+
+
+Seite 5 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2 SAFETY
+
+
+2.1 Qualifications of service technicians
+
+
+The described activities may be carried out only by electrical engineers
+and electrical engineers for specific activities if they have been trained
+by BSH or an authorised establishment.
+
+
+2.2 Identification of danger levels
+
+
+Identification
+
+Meaning
+
+
+Imminent danger which may result in death or
+serious injury if it is not avoided.
+
+WARNING
+
+Potentially imminent danger which may result in
+death or serious injury if it is not avoided.
+
+CAUTION
+
+Potentially imminent danger which may result in minor
+injury or damage to property if it is not avoided.
+
+
+2.3 Identification of damage to property
+
+
+Identification
+
+Meaning
+
+
+Warning of potential damage to property
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 6 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2.4 General safety instructions
+
+
+► Read repair manual and follow the instructions included in it.
+
+► Proceed systematically and follow the instructions for
+troubleshooting and repairs.
+
+► When repairs are complete, check the effectiveness of the protect¬
+ive measures in accordance with VDE 0701 or the corresponding
+country-specific regulations and perform a function test.
+
+If the test is not passed, clearly identify the appliance as not safe
+and inform the operator in writing.
+
+The test for the effectiveness of the protective measures must be
+documented in a suitable manner. It is recommended to write
+down the measured values.
+
+► Use only conductors which comply with the currently valid health
+and safety regulations at work.
+
+
+
+/fk
+
+
+DANGER
+
+
+Exposed live parts
+
+Danger to life caused by electric shock!
+
+► Disconnect the appliance from the power supply.
+
+► Do not touch housing, frame or components.
+
+► Use residual-current-operated circuit-breaker if tests
+have to be conducted while the appliance is live.
+
+► Ensure that the resistance of the protective conductor
+does not exceed the standardised values.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+A
+
+A WARNING |
+
+Exposed conductive parts may be live if a fault has
+occurred.
+
+Danger to life caused by electric shock!
+
+► Disconnect the appliance from the power supply.
+
+► Do not touch housing, frame or components.
+
+► Use residual-current-operated circuit-breaker if tests
+have to be conducted while the appliance is live.
+
+► Ensure that the resistance of the protetive conductor
+does not exceed the standardised values.
+
+
+
+
+A CAUTION
+
+Risk of being cut on sharp edges.
+
+
+► Wear protective gloves.
+
+► Wear personal protective equipment.
+
+
+A
+
+A CAUTION
+
+/ t \
+
+Charged capacitors
+
+
+Risk of injury from electric shock and startle response.
+
+► Discharge capacitors before working on the appliance.
+
+
+Seite 7 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+NOTE
+
+
+Components which come into contact with electro¬
+static voltage will be damaged beyond repair
+
+► Before carrying out any work, apply protective system
+to components susceptible to electrical discharge.
+
+► Observe measures to protect the components suscep¬
+tible to electrical discharge.
+
+
+NOTE
+
+
+Components which are replaced haphazardly will be
+damaged beyond repair
+
+► Before replacing components, perform
+troubleshooting.
+
+► Check systematically.
+
+► Observe Technical Documentation.
+
+► Do not replace components without reason.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 8 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3 CONSTRUCTION AND FUNCTION
+
+
+3.1 Chapter describing design and function
+
+Overall view of the appliance with all components
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+1
+
+Power module
+
+8
+
+Water softener
+
+2
+
+Heat pump
+
+9
+
+Counterweight
+
+3
+
+Drain pump
+
+10
+
+Heat exchanger (optinally)
+
+4
+
+Overflow conduit / gutter
+
+11
+
+Outlet hose
+
+5
+
+Sealsystem
+
+12
+
+Inlet hose, cold water
+
+6
+
+Sump
+
+13
+
+Inlet hose, hot water -
+optionally
+
+7 Outlet Valve
+
+
+
+
+Seite 9 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.2 Chapter describing design and function
+
+Overall view of the appliance with all components
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+1
+
+Water storage tank
+
+9
+
+Outlet valve heat exchanger
+
+2
+
+Power module
+
+10
+
+Polystyrene float
+
+3
+
+Outlet valve water storage tank
+
+11
+
+Water softener
+
+4
+
+Heat pump
+
+12
+
+Counterweight
+
+5
+
+Drain pump
+
+13
+
+Heat exchanger
+
+6
+
+Overflow conduit / gutter
+
+14
+
+Inlet hose
+
+7
+
+Filtersystem
+
+15
+
+Outlet hose
+
+8
+
+Sump
+
+
+
+
+Seite 10 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.3 Door sensor
+
+
+3.3.1 Position of the door sensor
+
+
+
+1
+
+Door sensor (Hall element)
+
+2
+
+Screw connection for door sensor
+
+
+The door sensor is situated in the centre at the top of the inner door.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+3.3.2 Function of the door sensor
+
+
+Hall sensors (also known as Hall probes, after Edwin Hall) use the
+Hall effect to measure magnetic fields.
+
+A permanent magnet is inserted in the door lock. When the door is
+closed, the permanent magnet is positioned exactly over the Hall
+sensor.
+
+When the door is opened or closed, the strength of the magnetic field
+changes on the Hall sensor.
+
+The Hall sensor modifies its power input. The electronics detect
+whether the door is open or closed.
+
+If the power input is outside a defined range, this is detected by the
+electronics as a fault.
+
+The Hall sensor responds to the direction of the magnetic field. An
+incorrectly fitted permanent magnet or incorrectly polarised signal
+lines may result in wrong information being sent to the electronics.
+
+
+Seite 11 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.4 Door lock/Childproof lock
+
+
+3.4.1 Overall view of the mechanical door lock
+
+
+
+1
+
+Door lock
+
+3
+
+Mechanical snap lock
+
+2
+
+Mechanical childproof lock (optional)
+
+4
+
+Permanent magnet
+
+
+The door lock is mechanical. A snap lock in the container frame
+engages in a recess in the door frame.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+3.4.2 Function of the mechanical childproof lock (optional)
+
+
+The mechanical childproof lock prevents the door from opening.
+Activation:
+
+Pull lever outwards and push to the right.
+
+Deactivation:
+
+Push lever all the way in.
+
+
+Seite 12 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.4.3 Electronic door lock (optional)
+
+
+The appliance can be secured to prevent programmes from being
+ended unintentionally (e.g. faulty operation by children).
+
+
+
+ABC
+
+
+
+
+
+Activating button lock:
+
+Start the required programme.
+
+Hold down button B for approx. 4 sec. until CL is indicated on the digital
+display.
+
+If any button is pressed while the programme is running, CL is dis¬
+played. The programme cannot be ended (reset).
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Deactivating button lock:
+
+
+Hold down button B for approx. 4 sec. until CL goes out.
+
+When the programme ends (on the digital display), the button lock
+is cancelled. If there is a power failure, the button lock is retained.
+Whenever a programme is started, the button lock must be re-activated
+
+
+Seite 13 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.5 Safety system
+
+
+3.5.1 Components in the safety system
+
+
+► AquaStop / water inlet valve
+
+► Overflow channel and drainage duct
+
+► Safety switch - base pan
+
+► Intelligent electronics
+
+
+3.5.2 Overflow channel and drainage duct
+
+
+
+Overflow channel
+
+
+Drainage duct
+
+
+2
+
+
+Leakage water is conveyed out of the container via the overflow
+channel, through the drainage duct and into the base pan.
+
+
+155 58300000157604 ara en c- 07.02.13
+
+
+3.5,3 Safety switch - base pan
+
+
+
+1 Safety switch 2 Polystyrene float
+
+
+The safety switch is mechanically connected to the polystyrene float.
+
+
+Seite 14 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.5.4 Function
+
+
+The safety system is based on an “active” system.
+
+The electronics continuously monitor the safety switch in the base
+pan. Even if the appliance is switched off.
+
+If water runs into the base pan, the safety switch is actuated.
+
+The appliance switches on.
+
+The electronics detect that the appliance was switched on via the
+safety system and immediately activates pump off.
+
+The AquaStop- / water inlet- valve is deactivated.
+
+Error code E: 15 or a flashing tap LED indicates the error to the
+customer.
+
+The appliance can no longer be operated until
+
+► The cause has been rectified and there is no longer any water in
+the base pan.
+
+► The appliance has been isolated from the power supply.
+
+Auxiliary function with devices with AquaStop:
+
+If leakage water runs into the base pan via the rinsing tank and the
+overflow channel, a further overflow can be prevented by switching on
+the drainage pump.
+
+If the supply hose is defective, water runs directly into the base pan
+via the external hose (leakage water hose). The AquaStop valve is
+deactivated.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 15 von 189
+
+
+
+
+
+3.6 Aquastop valve
+
+
+3.6.1 Design
+
+
+The Aquastop valve is an electromechanical safety valve. The coarse
+and fine filters are located on the screw connection for the tap. Under
+the filters is the flow limiter. It limits the water flow to 2.5 litres.
+
+The Aquastop valve is enclosed by a housing. A leakage water hose
+(external hose -> jacket around the supply hose) runs from the
+housing into the base pan.
+
+The leakage water hose contains the water supply hose and the
+electric control cable for the solenoid valve.
+
+
+3.6.2 Function
+
+
+In the idle state the coil is de-energised and the seal interrupts the
+water flow by the effect of the spring which presses on the armature.
+If the Aquastop valve is connected to the water mains, the water
+pressure also acts from behind on the seal and supports the sealing.
+
+If leaks occur in the area of the valve or supply hose, these are
+conveyed into the base pan via the leakage water hose.
+
+A polystyrene float activates the electronic safety system via a micro¬
+switch. The coil of the AquaStop valve is deactivated by the elec¬
+tronics and interrupts the flow of water into the appliance.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+1
+
+Coarse filter
+
+M
+
+Seal |
+
+2
+
+Fine filter
+
+6
+
+Control cable
+
+3
+
+Flow limiter
+
+M
+
+Leakage water hose |
+
+4
+
+Coil
+
+8
+
+Pressure hose - water supply
+
+
+Seite 16 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.7 Water inlet valve
+
+
+3.7.1 Design
+
+
+The water inlet valve is an electromechanical safety valve. The supply
+hose is attached from the screw connection on the tap to the water
+inlet valve.
+
+The coarse filter is on the screw connection for the tap. Under the filter
+is the flow limiter. It limits the water flow to 2.5 litres.
+
+
+The water inlet valve is controlled via the electronics.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+1 2 3
+
+
+
+9 8 7 6 5 4
+
+
+1
+
+Coarse filter
+
+6
+
+Coil
+
+2
+
+Union nut
+
+7
+
+Seal
+
+3
+
+Pressure hose - water supply
+
+8
+
+Flow limiter
+
+4
+
+Retaining plate
+
+9
+
+Pressure hose - water supply
+
+5
+
+Connector
+
+i
+
+i
+
+
+Seite 17 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.8 Water inlet
+
+
+When a rinse programme starts, the water inlet valve is actuated for
+5 seconds. Water is expected to run in. Simultaneously pulses are
+expected from the impeller wheel counter on the electronics. If these
+remain off, an error code is displayed and the programme is not
+started.
+
+If pulses are received, the programme is started.
+
+When the programme starts, the electronic control opens the Aqua-
+stop/water inlet valve (filling valve).
+
+Water flows into the water inlet via the supply hose. The flow sensor
+and the free flow line are located in the supply channel of the water
+inlet.
+
+The water flows either into the granulate container (soften) or into the
+salt container (regenerate) via the regeneration valve in the water
+softening system.
+
+The outlet opening of the water softening system conveys the water
+back to the water inlet.
+
+The water flows directly into the rinsing tank via the outlet opening.
+
+
+3.8.1 Bithermal connection (optional)
+
+
+Appliances with bithermal water connection have 2 supply hoses with
+AquaStop valve.
+
+The colour of the AquaStop valve identifies the difference between
+cold and hot water connections. The electronics control both valves
+separately. The appliance is supplied with either cold water or hot
+water.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+1
+
+Free flow line
+
+7
+
+Impeller wheel with flow sensor
+
+2
+
+Heat exchanger drainage valve
+
+[ 8 ]
+
+Supply hoses
+
+3
+
+Water softening system
+
+9
+
+AquaStop valve for hot water
+
+4
+
+Regeneration valve
+
+10
+
+AquaStop valve for cold water,
+optionally water inlet valve
+
+5
+
+Outlet opening
+
+11
+
+Heat exchanger water channel
+
+6
+
+Mixing piece
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Devices with "heat exchanger Light" have no drainage valve. A sealing
+plug allows the water to flow directly into the water softener.
+
+
+
+
+
+Heat exchangerr
+
+
+2
+
+
+Closing plug
+
+
+155 58300000157604 ara en c- 07.02.13
+
+
+Seite 19 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.9 Water inlet
+
+
+When a rinse programme starts, the water inlet valve is actuated for
+5 seconds. Water is expected to run in. Simultaneously pulses are
+expected from the impeller wheel counter on the electronics. If these
+remain off, an error code is displayed and the programme is not
+started.
+
+If pulses are received, the programme is started.
+
+When the programme starts, the electronic control opens the Aqua-
+stop/water inlet valve (filling valve).
+
+Water flows into the water inlet via the supply hose. The flow sensor
+and the free flow line are located in the supply channel of the water
+inlet.
+
+The water flows either into the granulate container (soften) or into the
+salt container (regenerate) via the regeneration valve in the water
+softening system.
+
+The outlet opening of the water softening system conveys the water
+back to the water inlet.
+
+The water flows directly into the rinsing tank via the outlet opening.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+1
+
+Free flow line
+
+6
+
+Impeller wheel with flow sensor
+
+2
+
+Outlet opening
+
+7
+
+Expansion opening
+
+3
+
+Water softening system
+
+8
+
+Supply hose
+
+4
+
+Regeneration valve
+
+9
+
+Drainage hose ventilation valve
+
+5
+
+Water inlet valve
+
+
+
+
+Seite 20 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.10 Flow sensor
+
+
+3.10.1 Function
+
+
+The flow sensor is attached in the water channel of the heat ex¬
+changer (impeller wheel counter). The impeller wheel rotates as water
+flows through the channel.
+
+A small permanent magnet attached to the impeller wheel switches
+both contacts of a magnetic switch (Reed switch). As a result, elec¬
+trical pulses are generated.
+
+These pulses are counted by the electronics. The electronics use
+these pulses to calculate the amount of water which flows into the
+appliance.
+
+
+
+| 1
+
+PCB with Reed contact switch
+
+3
+
+Impeller wheel |
+
+2
+
+Permanent magnet
+
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+3.10.2 Design of mechanical reed contact
+
+
+1 2 3
+
+
+
+Reed contact switches switch or interrupt circuits. They are contact
+tongues fused in a glass flask in a vacuum or an inert gas and which
+simultaneously form the contact spring and the armature.
+
+The name derives from the reed of woodwind instruments as it
+resembles the oscillating contact tongues. The contact tongues are
+manufactured from a ferromagnetic material (e.g. soft iron) coated
+with a noble metal. The contacts are actuated by an externally acting
+magnetic field which is generated electrically by an approaching
+permanent magnet or in an appropriate magnetic coil. The magnetic
+field activates the two contact tongues which then close the circuit. As
+soon as the magnetic field declines or a certain force drops below
+a minimum value, the spring effect opens the contact again.
+
+Reed contact switches are very sensitive to mechanical effects such
+as distortion.
+
+
+Seite 21 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.11 Expansion opening
+
+
+The heat exchanger is connected to the rinsing tank by the expansion
+opening.
+
+During the heating process the air in the rinsing tank expands. To pre¬
+vent an overpressure and to ensure that the door is pressed on, air
+escapes via the expansion opening.
+
+If the door is opened while the washed utensils are warm, cold air
+flows into the appliance.
+
+If the door is closed, the air is heated by the warm washed utensils
+and expands. Overpressure occurs.
+
+This overpressure is released via the expansion opening onto the heat
+exchanger where it is dissipated via a small air hole.
+
+
+
+i
+
+
+Expansion opening in heat exchanger
+system
+
+
+155 58300000157604 ara en c- 07.02.13
+
+
+
+1
+
+Expansionsoffnung in water inlet
+system
+
+
+
+
+Seite 22 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.12 Free flow line
+
+
+
+1
+
+
+1
+
+Free flow line
+
+3
+
+Lug
+
+2
+
+Air equalisation opening
+
+
+
+
+The free flow line is a water bend with an opening.
+
+The curved shape accelerates the water which flows past the opening.
+
+As a result, almost no water can escape through the opening even at
+a low water pressure. If water nevertheless escapes, it flows into the
+appliance. In the case of appliances up to FD8903 the water runs into
+the tank via the expansion opening. With FD8904 a lug was inserted
+into the heat exchanger. Escaping water flows into the heat exchanger.
+
+This measure is stipulated by the deutsche Vereinigung des Gas- und
+Wasserfaches (DVGW).
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+If there is low pressure in the water line, water may flow out of the
+machine into the water supply system in the worst case scenario.
+
+Only air is drawn in through the opening in the flow line and the return
+flow of water is prevented.
+
+
+3.12.1 Flow characteristics in the free flow line
+
+
+
+1
+
+
+
+Air equalisation opening
+
+
+Seite 23 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.13 Water softening system
+
+
+The water softening system (ion exchanger) is a container which is
+filled with fine-grained synthetic resin granules. This synthetic resin
+replaces calcium and magnesium ions in the water with sodium ions
+which are on its surface.
+
+
+
+1
+
+Ion exchanger
+
+5
+
+Salt dispenser cover
+
+2
+
+Water inlet
+
+6
+
+Float element (optionally)
+
+3
+
+Water outlet
+
+7
+
+Salt dispenser
+
+4
+
+Regeneration valve
+
+8
+
+Low salt sensor
+
+
+Technical specifications:
+
+
+Capacity:
+
+
+
+Fine-grained salt
+
+Coarse-grained salt
+
+ca. 1.3
+ca. 0.9
+
+kg
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+3.13.1 Water softening
+
+
+
+The untreated water with its hardness constituents is conveyed via the
+synthetic resin. Calcium and magnesium are bonded to the surface of
+the exchange compound while sodium ions are released into the
+water. When all sodium ions have been replaced with ions of the hard¬
+ness constituents, the capacity of the water softening system is ex¬
+hausted and must be regenerated.
+
+
+Seite 24 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.13.2 Regeneration
+
+
+
+To make the ion exchanger functional again, a concentrated salt
+solution (sodium chloride) is conveyed from the salt dispenser by the
+water softener. Due to the large surplus the sodium ions from the salt
+solution displace the calcium and magnesium ions and attach them¬
+selves to the exchange compound. The ion exchanger is now “loaded”
+(regenerated) again and ready for use.
+
+
+3.13.3 Regeneration cycle
+
+
+In dependence of the adjusted water hardness and the
+recognized quantity of water the regeneration cycle is steered by
+electronics.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 25 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.14 Regeneration valve
+
+
+A 2-way valve (regeneration valve) is installed in the water softening
+system. This valve controls the water flow:
+
+► Direct path into the ion exchanger
+
+► Regenerate via the salt dispenser
+
+
+3.14.1 Design
+
+
+
+I '
+
+Valve with armature
+
+3
+
+Coil |
+
+2
+
+Spring
+
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+3.14.2 Water passages in the water softening system
+
+
+When the regeneration valve is in the idle state, the water is conveyed
+directly into the ion exchanger and softened.
+
+
+
+1
+
+Untreated water inlet regeneration valve
+
+2
+
+Untreated water outlet regeneration valve
+
+
+Seite 26 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Untreated water inlet regeneration valve
+with water inlet
+
+
+Untreated water outlet regeneration
+valve with water inlet
+
+
+If the regeneration valve is actuated, the water flows into the salt
+dispenser and is enriched with salt.
+
+The water is conveyed back to the regeneration valve via the water
+channels of the water softening system. The brine solution flows into
+the ion exchanger. The granules are regenerated. The brine solution
+is conveyed into the rinsing tank via the heat exchanger and pumped
+out.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+1
+
+Untreated water inlet regeneration valve
+
+3
+
+Salt water inlet regeneration valve
+
+2
+
+Untreated water outlet regeneration valve
+
+4
+
+Salt water outlet regeneration valve
+
+
+Seite 27 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Untreated water inlet regeneration valve
+with water inlet
+
+
+Salt water inlet regeneration valve
+with water inlet
+
+
+o
+
+Untreated water outlet regeneration valve
+
+A
+
+Salt water outlet regeneration valve
+
+
+with water inlet
+
+
+with water inlet
+
+
+155 58300000157604 ara en c- 07.02.13
+
+
+Seite 28 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.15 Low salt detection
+
+
+
+i
+
+
+Water softening system
+
+
+2
+
+
+PCB with light barrier
+
+
+The PCB for the low salt indicator is attached with clips to the right
+side of the water softening system (front side of appliance).
+
+
+1
+
+
+
+
+1
+
+Photodiode
+
+3
+
+Transmitter LED
+
+2
+
+Regeneration salt
+
+
+
+
+The salt level is detected via a light barrier. If the regeneration salt
+runs low, the line in the light barrier is freed and the electronics detect
+“Add salt”.
+
+If the low salt indicator appears, there is still so much salt in the
+appliance that some more regeneration processes may occur.
+
+According to this principle it is not necessary to fill the salt dispenser
+with water when switching on the appliance for the first time.
+
+Filling with salt tablets is system-dependently not recognized.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 29 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.16 Filter system
+
+
+
+1
+
+Fine filter cylinder
+
+3
+
+Coarse filter
+
+2
+
+Surface filter, alternatively stainless
+steel or plasic
+
+
+
+
+The 3-stage filter system is intended to prevent particles from getting
+into the rinsing circuit and impairing the pumping or spraying system.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+3.16.1 Fine filter cylinder
+
+
+Conventional fine filter systems are based on a round cylinder shape.
+If the cylinder is rolled out, the filter surface can be seen.
+
+
+
+The new fine filter system is based on a corrugated fine filter cylinder.
+If it is rolled out and smoothed, a 1.5x filter surface can be seen.
+
+
+1 2 3
+
+
+
+1
+
+Corrugated fine filter cylinder, rolled up
+
+3
+
+Fine filter cylinder, rolled out
+
+2
+
+Fine filter cylinder, rolled out
+
+
+
+
+Seite 30 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.17 Pump sump
+
+
+The pump sump is illustrated here with all mounted parts.
+
+
+
+
+
+Drain pump
+
+
+5
+
+
+Water switch (optionally)
+
+
+Connection for lower spray arm
+
+
+Water switch motor with pulse
+generator (optionally)
+
+
+Supply pipe connection for roof sprinkler
+(optionally)
+
+Supply pipe connection for upper spray
+arm
+
+
+7
+
+
+Heating pump
+
+
+2
+
+
+3
+
+4
+
+5
+
+6
+
+
+7
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+1
+
+Aqua sensor (optionally)
+
+3
+
+Suction cap
+
+2
+
+Drain pump cover
+
+
+
+
+3.17.1 Covers in the pump sump
+
+
+The suction cap ensures that the pump has an optimized suction
+performance and flow performance. No air or dirt is drawn in. This cap
+should not be removed by the customer.
+
+The cover of the drain pump is used to channel the water. Without the
+cover the drain pump cannot build up any pressure.
+
+Customers may remove the drain pump cover for cleaning purposes.
+
+
+If the cover is not correctly attached, the water cannot be pumped out.
+
+
+Seite 31 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.18 Water switch
+
+
+7
+
+
+6
+
+5
+
+4
+
+
+1
+
+2
+
+
+3
+
+
+4
+
+
+
+Locking disc
+Seal
+
+
+Pulse generator (switch)
+
+
+Drive motor
+
+
+5
+
+6
+
+
+7
+
+
+Cog with cam plate
+Cog
+
+Connection water storage tank
+(optionally)
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+The water switch controls the water passage of the 3 spray levels and
+the filling of the optional water storage tank.
+
+It consists of a drive motor with cam plate, pulse generator and the
+locking disc. When the appliance is switched on, the motor is actuated
+via a triac. The cam plate is attached to the motor axle. The cam plate
+actuates a switch (pulse generator) which transmits pulses of different
+length and intervals to the electronics. If the electronics detect the
+standard setting, the water switch is initialised.
+
+The locking disc is rotated depending on the actuation. In doing so,
+holes of varying size release the water passage on the particular
+spray level or the connection of the hose to the optional water storage
+tank. The arrangement of the openings in the locking plate allows
+several levels to be actuated simultaneously or alternately.
+
+
+Seite 32 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.19 Heating pump
+
+
+3.19.1 Overall view of the heating pump
+
+
+The heating pump contains the heater, temperature sensors and cir¬
+culation pump in one housing.
+
+
+
+
+6 5
+
+4
+
+3
+
+1
+
+Pressure connection
+
+4
+
+Heater connection
+
+2
+
+Circulation pump motor
+
+5
+
+Housing cover
+
+3
+
+Circulation pump motor connection
+
+6
+
+Intake connection
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+3.19.2 Design of the heating pump:
+
+
+l 2 3
+
+
+
+1
+
+Pump housing with internal temperature
+shield made of metal
+
+3
+
+BLDC motor
+
+2
+
+Heating tube with NTCs
+
+
+
+
+Seite 33 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Pressure connection
+
+
+Guide wheel
+
+
+Heating tube with NTCs
+
+
+3 BLDC motor
+
+
+Intake connection
+
+Pump housing with intake and
+pressure connections
+
+
+4 Pump wheel
+
+
+155 58300000157604 ara en c- 07.02.13
+
+
+3.19.3 Function of the circulation pump
+
+
+The water is drawn in via the intake connection. The guide wheel
+guides the water evenly along the heating tube. The water is pumped
+to the water points via the pressure connection.
+
+While water is being circulated, the BLDC motor (Brushless DC Motor)
+signals different states to the power electronics via the current
+consumption of the individual windings:
+
+► No water,
+
+► too little water, snorkels
+
+► adequate water level, (true running)
+
+► pump blockage.
+
+
+Safety-relevant states, such as “Heating without water” or “Water
+temperature too high”, are detected and evaluated for the heating
+operation.
+
+If the pump is blocked, this is detected by the electronics. By several
+approach attempts, the pump try to loosen the blockage.
+
+If this is not successful, the running programme ends. A corres¬
+ponding error code is saved in the error memory.
+
+
+Seite 34 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.19.4 Design of the heater
+
+
+
+The heating paths are applied to a specially coated metal tube.
+The connections and two NTCs are integrated in the heating paths.
+
+The heating tube cannot be replaced separately.
+
+
+3.19.5 Function of the heater / NTCs
+
+
+The water temperature is determined via the NTCs.
+
+In heating mode the electronics detect the temperature increase which
+occurs.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+If the appliance is connected to a hot water connection or solar
+equipment, the heater is switched off at a supply water temperature of
+> 70 °C.
+
+
+Seite 35 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.20 Drain pump
+
+
+
+
+1
+
+Catch mechanism
+
+1 3
+
+Impeller wheel
+
+2
+
+Seal
+
+4
+
+Cable holder
+
+
+The water is drawn in via the water outlet opening of the pump sump.
+The impeller wheel pumps the water through the non-return valve into
+the drainage hose.
+
+While water is being pumped out, the BLDC motor (Brushless DC
+Motor) signals different states to the power electronics via the current
+consumption of the individual windings:
+
+► No water, (idling)
+
+► No pressure build-up (missing service flap)
+
+► Pump blockage
+
+► Blocked or kinked drainage
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+If there is too little water in the pump area, pumping is stopped.
+
+If there is no cap in the pump sump, water pressure cannot build up.
+An error code is saved in the electronics.
+
+
+If the pump is blocked, this is detected by the electronics. By brief
+intermittent pumping, the pump attempts to loosen the blockage.
+
+
+If drainage is disrupted by a blockage or a kink in the drainage hose,
+pumping is stopped. An error code is saved in the electronics.
+
+Detection occurs via the current input of the pump during idling and
+the different load states.
+
+
+Seite 36 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.21 Aqua sensor (optional)
+
+
+
+Seal
+
+
+PCB with light barrier
+
+
+Housing
+
+
+A infrared diode and a phototransistor are located opposite each other
+in a U-shaped translucent housing on a board.
+
+The infrared diode transmits infrared light through the detergent
+solution flowing between the U-shaped housing. Depending on the
+turbidity, the light-sensitive base of the phototransistor becomes
+conductive.
+
+The measurement is analysed in turbidity ranges. The values are
+saved in the electronics. The Aqua sensor is active in the prerinse, the
+wash and at the end of the wash. The result of the Aqua sensor
+analysis influences the sequence of the rinse programmes.
+
+A wide range of programme structures is possible in the automatic
+programme.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+In each programme sequence in which the Aqua sensor is active the
+Aqua sensor is calbrated.
+
+If calibration is defective, an error is written into the error memory of
+the power electronics. The measured value is set to “turbid” and
+a maximum programme sequence occurs
+
+
+No Aqua sensor installed
+
+■_ J ► There are appliances which are supplied without
+
+Aqua sensors. Nevertheless, the electronics check
+the Aqua sensor and save an error message.
+
+
+Seite 37 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.22 Spray system
+
+
+The spray system consists of 3 spraying levels: the lower and upper
+spray arms and an optional roof shower head. Water is supplied to the
+upper spray arm and the roof shower head via the supply pipe
+attached to the inside of the tank rear panel. This pipe is connected to
+the pump sump by a direct plug-and-socket connection.
+
+The supply pipe has 2 separate water channels. As a result, the upper
+spray arm and the optional roof shower head can be actuated
+separately.
+
+The upper spray arm is attached by its inlet pipe directly to the top
+basket. The supply pipe is connected by a coupling. Optionally, the
+height can be adjusted by max. 3 levels (Rackmatik).
+
+The lower spray arm is connected by its bearings directly to the pump
+sump. It has a nozzle on the underside to clean the surface filter and
+to rinse dirt into the filter system.
+
+
+Appliances without a water switch do not have the roof shower head.
+Both spray arms can only be operated simultaneously.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+
+\ \ tft t t t til
+
+
+7
+
+6
+
+
+
+1
+
+2
+
+3
+
+4
+
+
+Roof shower/roof spinner (optional)
+Coupling for upper spray arm
+Supply pipe
+Water switch (optional)
+
+
+5
+
+6
+
+7
+
+8
+
+
+Heating pump
+Pump sump
+Lower spray arm
+Upper spray arm
+
+
+i
+
+
+2
+
+
+3
+
+
+4
+
+5
+
+
+Seite 38 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.23 Basket system
+
+
+The basket system consists of 2-3 levels. The baskets differ in
+features and colour depending on appliance class. The table indicates
+the differences in features (date 07.2008).
+
+
+
+Vario
+
+VarioFlex
+
+VarioFlexPlus
+
+Top basket
+
+
+
+
+
+Ball ends
+
+—
+
+—
+
+■
+
+Split additional cup racks, hinged
+
+■
+
+■
+
+■
+
+Folding spikes
+
+optional
+
+■
+
+■
+
+Optimised glass holder
+
+—
+
+—
+
+■
+
+Height-adjustable basket
+(3x Rackmatic)
+
+optional
+
+■
+
+■
+
+Basket handle
+
+—
+
+■
+
+■
+
+Dosing assistant
+
+■
+
+■
+
+■
+
+
+Bottom basket
+
+
+
+
+
+Ball ends
+
+—
+
+—
+
+■
+
+Split additional cup racks, hinged
+
+optional
+
+■
+
+■
+
+Holder for long-stemmed glasses
+
+—
+
+—
+
+■
+
+High basket back
+
+—
+
+—
+
+■
+
+Basket handle
+
+—
+
+■
+
+■
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+3.23.1 Cutlery drawer - option
+
+
+
+The cutlery drawer is attached at the very top of the rinsing tank. It is
+used as a holder for cutlery, other cooking accessories and also
+espresso cups. The utensils are washed primarily by the roof
+sprinkler. See Spray system.
+
+
+Seite 39 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Loading example
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+3.23.2 VarioDrawer Plus - optionally from 10/2011
+
+
+
+2 Lowering mechanism
+
+
+4 Opening
+
+
+Starting from 10/2011 a VarioDrawer comes to the employment.
+This contains 2 rows flip tiens and lowerable files in the external
+areas, separately for right and left.
+
+
+Seite 40 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Representation of mobile elements and loading example:
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+3.23.3 Top basket
+
+
+
+Knife shelf
+
+
+Rackmatik plate
+
+
+Folding spikes
+
+
+Basket handle
+
+
+Split, hinged additional cup racks
+
+
+The extendable top basket is loaded with smaller plates, glasses and
+cups. The utensils are cleaned by a spray arm under the top basket.
+When the top basket is pushed in, it docks with the supply pipe at the
+rear to make the water connection (see Spray system).
+
+
+Seite 41 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Representation of mobile elements
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Loading example
+
+
+
+Seite 42 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+3.23.4 Bottom basket
+
+
+
+\\
+
+Ball ends
+
+[ 4
+
+Folding spikes
+
+2
+
+Holder for long-stemmed glasses
+
+5
+
+Cutlery basket (optionally)
+
+3
+
+Split, hinged additional cup racks
+
+6
+
+Basket handle
+
+
+The bottom basket is moved out of the appliance on rollers. The fixed
+lower spray arm cleans the utensils in the bottom basket (see Spray
+system).
+
+
+Seite 43 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Representation of mobile elements:
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Loading example:
+
+
+
+Seite 44 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Loading example:
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+Seite 45 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.23.5 Ball ends
+
+
+Ball ends are small balls on the tips of the folding spikes. If glasses or
+plates are placed on standard spikes, streaks may form in the area
+where the utensil touches the spike. The ball ends generate
+a minimum gap. As a result, utensils can be washed and dried without
+streaks.
+
+
+3.23.6 Etagere
+
+
+An etagere is an additional hinged shelf in the baskets. As it is
+attached in the top of the basket, this produces another level (etage).
+
+There is space on this level for mocha cups or small objects.
+
+
+3.23.7 Folding spikes
+
+
+These spikes can be folded down so that utensils can be arranged
+more flexibly. The spikes can be folded down on several levels or only
+on one level.
+
+
+3.23.8 Rackmatik
+
+
+The height adjustment for the top basket is called Rackmatik.
+The adjustment can be on several levels (3 levels). The supply pipe
+has connections for one 3-level Rackmatik.
+
+The top basket can also be tilted to the right or left.
+
+The metal holders of the Rackmatik are pressed mechanically into the
+top basket. If the holders are bent open, the surface of the top basket
+may be damaged.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+3.23.9 Holder for long-stemmed glasses
+
+
+A folding bracket on the back of the bottom basket can be folded
+forwards so that long-stemmed glasses can also be arranged on
+a 2nd row.
+
+
+Seite 46 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.24 Dosing assistant
+
+
+
+Top basket
+
+
+Dispenser
+
+
+Handle cover
+
+
+Spray arm top basket
+
+
+The dosing assistant is an interaction between the arrangement of
+the dispenser and the handle cover in the top basket.
+
+
+The dispenser is situated in the middle of the door on the upper side
+of the door.
+
+In the top basket is the handle cover or tab drawer.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+The tab drops into the tray. The spray arm in the top basket sprays
+the tray from below to dissolve the tab.
+
+The bottom basket can no longer be pulled out over the dispenser.
+Food remnants can no longer drop into the dosage chamber and
+block it.
+
+
+Seite 47 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.25 Water outlet
+
+
+
+1
+
+2
+
+3
+
+4
+
+
+Drain pump
+Inner drainage hose
+Input water outlet
+Output water outlet
+
+
+5
+
+6
+7
+
+
+Air duct
+
+Float chamber with float
+Drainage hose
+
+
+1
+
+2
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+If the drain pump is actuated for draining, the water is pumped to the
+heat exchanger. The water flows to the drainage hose via the heat
+exchanger and out of the appliance.
+
+A non-return valve is installed in the hose connection of the pump
+sump. This prevents the return of waste water into the pump
+sump.
+
+
+Seite 48 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.26 Non-return valve
+
+
+
+1
+
+Pump sump
+
+3
+
+Sealing lip
+
+2
+
+Non-return valve
+
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+The non-return valve prevents water from running back out of the
+drainage area of the appliance.
+
+This prevents dirt residue, dirty water or detergent residue from
+flowing back into the rinsing circuit.
+
+
+Seite 49 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.27 Ventilation sequence
+
+
+6
+
+5
+
+4
+
+
+2
+
+1
+
+
+
+n
+
+Input water outlet
+
+r 4
+
+Float chamber
+
+2
+
+Output water outlet
+
+5
+
+Float
+
+C 3
+
+Air duct 6
+
+Ventilation opening
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+During pumping, water is pumped to the drainage hose via the
+drainage channel of the heat exchanger / water inlet.
+
+A continuous water flow occurs. If the drainage is lower than the
+appliance, the water flows out of the appliance by suction effect even
+if the drain pump is no longer actuated.
+
+In the float chamber there is so much water that the float floats and
+the ventilation opening closes.
+
+The ventilation opening is released by the float as soon as the water
+flow in the water outlet decreases. The appliance cannot be drained
+while the liquor pump is deactivated as air can flow in via the
+ventilation opening.
+
+
+If the drainage hose is defective (blockage, kink), pressure builds up.
+
+Electronics detects the blockage over by drain pump
+An error code is saved in the failure memory.
+
+
+Seite 50 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.28 Dispenser
+
+
+When the dispenser is filled with rinse aid, the cover is closed. It stays
+closed until it is manually opened again.
+
+The dosing chamber for detergent is opened mechanically in the
+appropriate washing section. Powdered detergent flows into the
+rinsing tank. Tabs drop into the handle cover (dosing assistant).
+
+
+
+12 3 4
+
+
+1
+
+Coil
+
+3
+
+Dosing pump
+
+r 2
+
+Anchor with switching mechanism
+
+4 1
+
+Low rinse aid sensor
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+1
+
+Rinse aid dispenser cover with seal
+
+5
+
+Detergent dispenser cover
+
+2 ]
+
+Rinse aid outlet opening
+
+6
+
+Detergent dosing chamber |
+
+3
+
+Rinse aid filler opening
+
+7
+
+Plastic bars
+
+4 ]
+
+Detergent flap locking button
+
+i
+
+i
+
+
+Seite 51 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.28.1 Function
+
+
+The actuator mechanism for the detergent cover is actuated via a coil.
+The coil is actuated via pulses from the power electronics.
+
+When the coil is switched on, the anchor is moved to the left.
+
+The anchor is connected by a plastic lever to the release lever of the
+detergent cover. When the actuation lever is turned, the detergent
+cover is released and opens.
+
+There is a switching mechanism between the coil anchor and the
+rinse-aid valve. The switching mechanism prevents rinse aid from
+being metered when the coil is initially actuated.
+
+When the detergent cover is opened, the mechanism switches similar
+to a “ballpoint mechanism”. The detergent cover is no longer actuated,
+but the dosing pump for rinse aid.
+
+With each pulse 1 ml of rinse aid is dispensed. The setting stage for
+the rinse aid corresponds to the pulses and the dispensed amount.
+To ensure that the rinse aid container drains, there is a scoop chamber.
+This is always filled when the appliance door is fully opened. The rinse
+aid flows out of this scoop chamber into the appliance. If the door is
+not fully opened, rinse aid may not flow into the appliance because the
+scoop chamber was not filled.
+
+A ventilation system is used to equalise the pressure in the dispenser.
+
+If the appliance door is opened, the actuating mechanism is “reset”.
+This causes the detergent cover to open first the next time the coil is
+actuated.
+
+If there is humidity left in the detergent dispenser and a detergent
+tablet is inserted, the tablet begins to dissolve slowly.
+
+2 plastic bars in the dispenser prevent the detergent from “sticking” to
+the housing.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+'1
+
+Coil
+
+3
+
+Anchor with switching mechanism
+
+2
+
+Release lever
+
+4
+
+Dosing pump
+
+
+Seite 52 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.29 Low rinse-aid sensor
+
+
+The optical low rinse-aid sensor consists of a transmitter diode and
+a photo transistor.
+
+A light beam is transmitted from the transmitter diode to the receiver
+diode via a prism. If the dispenser is full, the light beam in the prism is
+scattered. The received signal is weaker than the transmitted one.
+
+
+
+1
+
+Receiver diode
+
+3
+
+Transmitter diode
+
+2
+
+Prism
+
+
+i
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+1
+
+Receiver diode
+
+3
+
+Transmitter diode
+
+2
+
+Prism |
+
+
+If the dispenser is empty, the light beam in the prism is reflected.
+The received signal is the same as the transmitted signal.
+
+The received signal is analysed and displayed via the power
+electronics.
+
+
+Seite 53 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.30 Door springs
+
+
+The door springs are situated on the right and left under the base pan.
+The tensile force is transferred to the door hinge with a tension cord
+via a deflection lever.
+
+The tensile force of the door springs cannot be adjusted.
+
+The installed spring and the cable system automatically adjust
+themselves to the door weight.
+
+Springs with different tensile forces are available. They are marked by
+coloured points. The allocation to the released furniture fronts is
+shown in a table in the chapter replacing the springs.
+
+
+
+1 2 3 4
+
+
+1
+
+Door spring
+
+3
+
+Deflection lever
+
+2
+
+Tension cord
+
+4
+
+Holder for tensioning cable
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Construction-partly the following spring system can be also used:
+
+
+
+1
+
+Holder for tensioning cable
+
+3
+
+Tension cord
+
+2
+
+Deflection lever
+
+4
+
+Door spring
+
+
+Seite 54 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.31 Variable hinge
+
+
+3.31.1 Description
+
+
+The variable hinge enables fully integrated dishwashers to be installed
+in kitchens with a low base.
+
+The device moves the decor front upwards when the door is opened.
+As a result, the overhang at the bottom is smaller and passes over the
+base.
+
+The gap between the base and furniture door can be reduced.
+If appliances are installed higher, the visual appearance is significantly
+improved.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 55 von 189
+
+
+
+
+
+
+
+3.32 Foot adjustment
+
+
+Depending on the design, the appliances feature 3 or 4 appliance feet.
+The adjustable heights vary.
+
+
+
+Illustration 1: Free-standing appliance
+
+
+155 58300000157604 ara en c- 07.02.13
+
+
+
+Illustration 2: Built-in & built-under appliance
+
+
+Seite 56 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.33 Customer settings
+
+
+Requirement:
+
+Appliance is switched on
+
+3.33.1 Button layout
+
+
+Q
+
+
+® oooooo
+
+
+K urn • LJfi
+
+
+OOOOOO o
+
+
+Sta t
+
+
+ABC
+
+
+
+B
+
+
+A
+
+
+o o e
+
+C-)
+
+0 •
+
+h ' ' U mil
+
+ooo
+
+OOP
+
+A *
+
+O O 0
+
+o °
+
+G o
+
+BSi
+
+
+c
+
+
+
+3.33.2 Selection of the customer settings
+
+Simultaneously press button A and the “Start” button
+
+3.33.3 Selection ranges
+
+To select the range, press button A.
+
+To change the value, press button C.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+3.33.4 Possible settings
+
+
+Range
+
+Display
+
+Selection
+
+Warm water
+connection
+
+A:00 - A:01
+
+Switch on and off,
+factory setting: A:00 - Off
+
+Hardness range
+
+H:00 - H:07
+
+8 ranges, On - Off
+factory setting: H:04
+
+Intensive drying
+
+d:00 - d:01
+
+Switch on and off,
+factory setting: d:00 - Off
+
+Rinse aid
+
+r:00 - r:06
+
+6 ranges, On - Off
+factory setting: r:05
+
+Buzzer
+
+B:00 - b:03
+
+3 ranges, off
+factory setting: b:02
+
+Language
+
+selection
+
+L:01 - L: 19
+
+19 languages
+
+factory setting: L:01, German
+
+Auto Power OFF
+
+P:00 - P-02
+
+P:00 - Off, Emotion light on
+
+P:01 - Off after 1 minute,
+
+Emotion light off
+
+P:02 - Off after 120 minutes,
+Emotion light off
+
+Factory setting: P:01
+
+EmotionLight
+
+E:00 - E:01
+
+On-Off
+
+factory setting: E:01 On
+
+On-board
+
+computer
+
+C:00 - C:01
+
+On-Off
+
+factory setting: C:01 On
+
+Info Light
+
+1:00-1:01
+
+On-Off
+
+factory setting: 1:01 On
+
+
+
+
+
+
+Partly optional functions
+
+
+3.33.5 Saving the setting
+
+
+Press “Start” button
+
+
+Seite 57 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.34 Emotion light (optionally)
+
+Emotion light is an internal light.
+
+
+
+1
+
+LEDs
+
+3
+
+2
+
+Ribbon cable
+
+
+
+Cap
+
+
+If the “Emotion Light” function is activated in the appliance menu,
+2 LEDs light up when the door is opened.
+
+The interior light (Emotion Light) comes on when the door is opened
+irrespective of whether the ON/OFF switch is switched on or off.
+
+When the door is closed the light is off. If the door is open for longer
+than 60 min., the light switches off automatically. The interior light is lit
+only when the set value P:00 is selected.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 58 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.35 Info light (optional)
+
+
+The user is provided with additional information by fully integratable
+models with a programme status display visible from the outside (info
+light).
+
+The info light consists of an LED and a fibre-optic cable. The light is
+bundled via the fibre-optic cable and is projected as a red light spot on
+the subsurface in front of the dishwasher while the programme is
+running.
+
+The info light is attached between the inner and the outer door on the
+right hinge plate and is actuated by the module.
+
+
+
+
+| A | LED
+
+B Fibre-optic cable
+
+
+
+I C I Light spot
+D Subsurface
+
+
+155 58300000157604 ara en c- 07.02.13
+
+
+«jiiiiiiiiiiiiii|i
+
+
+Seite 59 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.36 TimeLight (optional)
+
+
+TimeLight projects user information about the operating state of the
+appliance for fully integrated models onto the floor in front of the
+appliance.
+
+Function:
+
+An LED radiates light which hits a condenser lens. The function of this
+lens is to collimate the incoming light to ensure that the LCD panel is
+evenly illuminated.
+
+The LCD panel has a resolution of 34 x 34 pixels.
+
+The graphic information is deflected via mirrors.
+
+The TimeLight projection module is available only as a complete
+module.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+1 1
+
+i
+
+LED
+
+4
+
+Mirror
+
+1 2
+
+i
+
+Condenser lens
+
+5
+
+Projection lens
+
+! 3
+
+i.
+
+LCD panel
+
+6
+
+—
+
+Housing
+
+
+Seite 60 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Projection process
+
+
+
+5 4
+
+
+F i
+
+Projection module in the base plate
+
+4
+
+Projection surface
+
+1 2
+
+Deflection mirror in the base plate
+
+5 !
+
+Base panel
+
+I 3
+
+Outer door
+
+i
+
+i
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+llllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllir
+
+
+Seite 61 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.37 Power module
+
+
+3.37.1 Position of the components
+
+
+
+1
+
+TH401 = water points
+
+9
+
+K304 = inrush current limiter
+
+2
+
+TH403 = reserve
+
+Optionally: Valve water storage tank
+/ Aqua stop valve warm water
+connection
+
+10
+
+K100 = bistable relay, security system
+
+3
+
+TH404 = heat exchanger-
+
+drainage valve (optionally)
+
+11
+
+K303 = heater
+
+
+4 TH405 = regeneration valve
+
+
+12 K305 = heater zeolith
+
+
+5 TH402 = filling valve
+
+
+13 K301 = relay security
+
+
+K201 = reversal relay circulation
+pump / drain pump
+
+
+Varistor, overvoltage protection
+
+
+K202 = reversal relay circulation
+pump / drain pump
+
+
+T412 = coil - dispenser
+
+
+155 58300000157604 ara en c- 07.02.13
+
+
+NOTE
+
+
+Electrostatic sensitive devices
+
+Components will be destroyed if touched
+
+► Before carrying out any work, apply protective system
+to components susceptible to electrical discharge.
+
+► Observe measures to protect the components
+susceptible to electrical discharge.
+
+
+Seite 62 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.38 Power cords - country versions
+
+
+3.38.1 Power cord
+
+
+The power cord has a cold appliance system connection and is
+enclosed with the appliance. When the appliance is switched on for
+the first time, the cable must be connected to the back of the
+appliance
+
+
+3.38.2 Country versions
+
+
+Different power cords are offered as optional accessories via Sales.
+
+
+
+Incorrect connected loads!
+
+Destruction of the appliance
+
+If a power cord is replaced with a power cord with
+a different plug, check the connected loads of the
+appliance with the supply voltages and frequencies
+of the particular country.
+
+
+3.38.3 Extension leads
+
+3 metre extension cables are available from customer service. These
+are currently released by PG.
+
+Material number EU version: 644533
+
+Material number GB version: 644534
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 63 von 189
+
+
+
+
+
+
+
+
+
+
+3.39 Operating module piezo buttons
+
+
+Appliances with piezo buttons have a flat tool bar. The surface
+responds to minimum touch. The reason for this is an affixed button
+which features extremely small crystal elements. The switching pulses
+are generated according to the principle of piezo technology.
+
+
+3.39.1 Fundamentals of piezoelectrics
+
+
+Mechanical pressure generates an electrical charge on certain
+crystals, also known as piezoceramics. Natural crystals exhibit this
+effect on a very small scale only, e.g. turmaline. Lead-zirconate-
+titanate is doped as a natural crystal by foreign atoms. As a result, the
+piezo effect is more pronounced.
+
+This crystalline property was discovered in 1880 by the physicists
+Curie. The tern “Piezo” is derived from the Greek word for “pressure"
+or “press”. When a pressure change occurs, voltage can be establish¬
+ed on two crystal surfaces. The pressure can be changed by bending,
+turning or pressing. This voltage is proportional to the applied force.
+
+
+
+A hexagonal crystal structure cell is illustrated here. Externally this cell
+is electrically neutral, as all charges are equalised.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+The centres of mass of the positive and negative charges are pushed
+towards each other by the pressure effect.
+
+
+
+A difference in charge occurs. This difference is picked up as a charge
+or voltage and analysed.
+
+
+When voltage is supplied, the effect is reversed and the crystals are
+excited until structural changes occur (expansion, vibration).
+
+
+Seite 64 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.39.2 Design of the piezoelectronics
+
+
+
+1
+
+Operating surface
+
+3
+
+Carrier material
+
+2
+
+Foil with piezo crystals
+
+
+
+
+The sensitivity of piezo ceramics is so high that pulses can be
+generated by different materials up to 4 mm thick.
+
+
+
+1 2 3 4 5 6
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+1
+
+Fascia with switching foil
+
+4
+
+Plastic support with fascia
+
+2
+
+Display panel
+
+5
+
+Control electronics
+
+3
+
+Matrices
+
+6
+
+Adhesive foil
+
+
+The utilised fascia consists of brushed and printed stainless steel. The
+switching foil is stuck on top. A ribbon cable runs from the side to the
+PCB.
+
+The carrier material is made of plastic. The 7-segment display
+matrices and the display panel are stuck on in the middle. The control
+electronics are glued into the back of the plastic support.
+
+To prevent unintentional switching states caused by bending or
+twisting, the control unit is glued mechanically into the front panel. It
+cannot be replaced separately.
+
+
+Seite 65 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.39.3 Switching properties
+
+
+Switching pulses of the crystalline material are generated during the
+pressure movement only. When the switching point is reached, there
+is no more change in pressure. The crystalline material then stops
+generating voltage.
+
+If several buttons have to be pressed simultaneously, the switching
+properties of the piezoelectronics require this to be done synchron¬
+ously.
+
+Buttons must be pressed simultaneously within 2 to 3 seconds.
+
+Example “Activation of special programmes”: press 2 buttons and then
+main switch within 2 seconds.
+
+
+3.39.4 Piezo power supply unit
+
+
+The function of this power supply unit is to transform the mains
+voltage for the supply of the piezo operating module and isolate it
+electrically from the power line.
+
+
+DANGER
+
+
+Exposed live parts
+
+Danger to life caused by electric shock!
+
+► Disconnect the appliance from the power supply.
+
+► Do not touch housing, frame or components.
+
+► Use residual-current-operated circuit-breaker if tests
+have to be conducted while the appliance is live.
+
+► Ensure that the resistance of the protective conductor
+does not exceed the standardised values.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 66 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.40 Liquor reservoir
+
+
+The liquor reservoir is a plastic container for storing water, similar to the heat
+exchanger. It is attached to the right side of the appliance.
+
+
+3.40.1 Function
+
+
+The liquor reservoir, depending on the device version, used in different program
+steps:
+
+
+• For devices with Turbo 20 min. program to save the pre-heated water.
+
+• For ECO models to save the rinse liquor from the last drying process for the
+next wash.
+
+
+During the Turbo 20 min program, the water is first heated and "saved" in the liquor
+store. After the device is loaded, and the cycle was continued, the hot water is led
+back into the container. The actual washing process kicks off with pre-heated water.
+The detergent dispenser works only after loading.
+
+
+The final rinse liquor consists of clean water with a small amount of rinse aid. Some
+of this water is saved for the next prerinse or rinse cycle.
+
+Is the special program Star Speed / Turbo 20 minutes selected, the liquor is drained
+and fresh water is heated.
+
+
+To do this, the water switch is positioned in such a way that an opening becomes
+free on the underside. The final rinse liquor is pumped through a hose to the liquor
+reservoir via this connection. The valve in the liquor reservoir, an actuator, is
+activated and the final rinse liquor is pumped into the liquor reservoir.
+
+There are 2.1 litres of washing liquor stored.
+
+
+To drain the liquor store, the actuator is activated and the stored liquid runs through
+the hose back into the sump.
+
+
+155 58300000157604 ara en c- 07.02.13
+
+
+3.40.2 Definition of “rinsing liquor”
+
+
+The term liquor denotes the solvent in its entirety (usually water) and all its
+(dissolved, emulsified or dispersed) constituents such as dyes, chemicals and
+additives.
+
+According to its use, liquors are identified for bleaching as bleaching liquor, for
+dyeing as dyeing liquor and for washing as washing liquor.
+
+(Source: Wikipedia)
+
+The terms washing liquor and liquor reservoir apply to German-speaking countries
+only. The term water storage tank is used in English.
+
+
+Seite 67 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.40.3 Design
+
+
+
+1
+
+Liquor reservoir
+
+4
+
+5
+
+Zeolith intake duct (optional)
+
+2
+
+Connection for water intake and
+drainage hose
+
+Container opening
+
+3
+
+Drainage valve for liquor reservoir
+(actuator)
+
+
+
+
+155 58300000157604 ara en c- 07.02.13
+
+
+3.40.4 Cleaning
+
+
+To prevent deposits or the occurrence of bacteria, the liquor reservoir is cleaned
+regularly. Every 10 to 18 rinse cycles, depending on used total quantity of water, the
+water is heated up to 70 C and the liquor reservoir, the pump well, the water supply
+and the heating pump are flushed.
+
+As the water is recirculated via the liquor reservoir, the utensils are not heated. The
+water and power consumption is included in the technical values.
+
+
+Seite 68 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+155 58300000157604 ara en c- 07.02.13
+
+
+Seite 69 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.41 D-bus2 / appliance software
+
+
+
+DANGER
+
+
+Exposed live parts
+
+Danger to life caused by electric shock!
+
+► Disconnect the appliance from the power supply.
+
+► Do not touch housing, frame or components.
+
+► Use residual-current-operated circuit-breaker if tests
+have to be conducted while the appliance is live.
+
+► Ensure that the resistance of the protective conductor
+does not exceed the standardised values.
+
+
+Communication between the electronically components is via
+a D-bus2.
+
+The D-bus2 consists of a 3-pole line system. The 3 lines are
+connected as follows:
+
+• 13,5 Vd.c. via GND
+
+• GND (possibly power potential)
+
+• Data line
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+The software can be manually imported (flashed). A connection with
+the D-bus2 is established via the UDA.
+
+
+A
+
+A CAUTION
+
+
+Voltage peaks with the release/connecting the plug
+contacts
+
+Destruction of the control module or the piezo power
+supply unit (optional) by net potential on the ground
+wire of the bus system.
+
+► Disconnect the appliance from the power line before
+release/connecting plug connectors.
+
+
+Seite 70 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.42 Weight
+
+
+Free-standing appliances have a weight in the rear area of the base
+pan. This prevents the appliance from tipping over if the door is
+opened and the baskets pulled out.
+
+There are 2 different concrete weights:
+
+Appliances with cutlery drawer: 6.5 kg
+
+Appliances without cutlery drawer: 5.5 kg
+
+Appliances with Zeolith additional heating system: 2.4 Kg
+
+
+
+i
+
+
+Counterweight
+
+
+155 58300000157604 ara en c- 07.02.13
+
+
+Seite 71 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+4 DIAGNOSTICS
+
+
+4.1 Malfunctions
+
+
+Fault
+
+Cause
+
+Fault correction
+
+Tablet does not dissolve.
+
+Spray arm stiff, sticking, touches container rear side.
+
+Check function of the upper spray arm
+
+(Use of glass door, material number: 81cm: 341333;
+
+86 cm: 341334).
+
+Tablet does not fall into the
+basket handle on 86 cm
+appliances.
+
+Tolerances
+
+Insert tablet chute (material number 614935) into top
+basket.
+
+Program Stops;
+
+Program cannot be started
+Program suspends
+
+Door lock not correctly closed, there door lock
+engaged. Closing force too highly.
+
+Close door firmly thereby the door lock works
+normally again.
+
+Closing force reduction by exchange of upper
+piping
+
+Tablet does not dissolve.
+
+Spray arm stiff, sticking.
+
+Check function of the upper spray arm
+
+(Use of glass door, material number: 81cm: 341333;
+
+86 cm: 341334).
+
+Tablet does not fall into the
+basket handle on 86 cm
+appliances.
+
+Tolerances
+
+Insert tablet chute (material number 614935) into top
+basket.
+
+Time leap in remaining
+time.
+
+Every 10 to 18 rinse cycles, depending on used total
+quantity of water, the liquor reservoir is flushed.
+
+The program execution time extends by approx. 20
+minutes.
+
+Advise customer.
+
+
+155 58300000157604 ara en c- 07.02.13
+
+
+Seite 72 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+4.2 Result faults
+
+
+Fault
+
+Cause
+
+Fault correction
+
+Poor rinsing result.
+
+• Tablet does not fall into the basket handle on 86 cm
+appliances.
+
+• Spray arm stiff, sticking.
+
+• non-return valve defectively/blocked/clogs
+
+• Dispenser does not open, because Tab blocks the
+dispenser cover, Tab upright inserted
+
+• remainders in the dispenser
+
+• Missing cover of water softener in AU models
+
+• Insert tablet chute (material number 614935) into
+top basket.
+
+• Check that the spray arms function
+
+(Use of glass door, material number: 81 cm:
+341333; 86 cm: 341334) -> replace spray arm.
+
+• Examine, release it
+
+• Advise customer, insert Tab correctly
+
+• Spraying arm blocked, dishes, smell donors in
+grip cap - > advise customer
+
+• AU models are partially coated with a "dummy" -
+equipped softener. Screw on lid.
+
+Unsatisfactory washing
+result in the bottom basket
+of zeolite appliances.
+
+Lower spray arm blocked on the blow-out cap of the zeolite
+container.
+
+Check that the cap is secure. It must be locked all the
+way.
+
+
+On account of an increased number of enquiries concerning the
+washing result of the series GV640, the possible reasons for the
+“poor washing result” complaint and information on possible
+remedies are listed below.
+
+Faults which can be clearly attributed to operating faults, as well
+as inadequate maintenance, must not be claimed under the
+warranty. Appropriate use and maintenance instructions can be
+found in the indicated chapters in the Instructions for use and
+Quick reference guide £3.
+
+From experience it is important to scrutinise not only the fault
+description but also the circumstances of the occurrence on
+acceptance of the order and to mention these in the order.
+
+
+• Does the problem persist, sporadically or at specific intervals?
+
+• Were different programmes or detergents used or tested?
+
+• Has the problem been occurring since a specific time (new
+utensils, change in detergent, ...)?
+
+• Are only utensils in certain areas (only top/bottom basket, only
+corner areas, ...) affected?
+
+The performance test must be conducted in the customer service
+test programme using the “glass door”.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 73 von 189
+
+
+
+
+
+
+
+
+
+
+1. Residue on the utensils
+
+
+Fault description
+
+Cause
+
+Remedial action
+
+Food remnants or sandy residue
+
+Utensils placed too closely together, overfilled.
+
+Observe correct arrangement of utensils (arrange according to
+
+Fiq. 1, Fiq. 2 and Fiq. 3).
+
+
+Spray arm blocked by utensils or cutlery.
+
+Arrange utensils so that spray arm can rotate without obstruction,
+(arranqe accordinq to Fiq. 2
+and Fia. 3);
+see O Utensils
+
+
+Utensils precleaned too intensely; sensors therefore decide on weak
+programme sequence. Stubborn soiling cannot be completely removed.
+
+Do not prerinse utensils; remove only large food remnants.
+
+Programme recommendation Eco 50°.
+
+
+Filter not locked in the pump sump or incorrectly inserted.
+
+Insert and lock filter correctly;
+see D3 Maintenance and care
+
+
+Spray arm nozzles, roof shower head blocked (e.g. lemon pips, etc.).
+
+Clean nozzles and roof shower head and insert/lock filter correctly;
+see ID Maintenance and care
+
+
+Coarse, micro and fine filter dirty.
+
+Clean filters;
+
+see ID Maintenance and care
+
+
+Spray arm bearings do not move smoothly (dirt around the bearings).
+
+Clean parts, show customer how to insert filter correctly.
+
+
+Spray arm or supply pipe deformed
+
+-> spray arm strikes the basket or the docking site.
+
+Replace spray arm.
+
+
+Waste-water pump blocked.
+
+Check waste-water pump;
+see ID Eliminating faults yourself
+
+
+Dirty water runs back into the appliance -> re-soiling.
+
+Check draining, check non-return valve for leaks.
+
+
+Top basket on right and left not set to same height.
+
+Set top basket to same height using side levers.
+
+
+Utensils unfavourably arranged (very large utensils e.g. pans in the
+bottom basket), avoid contact points, prong rows bent.
+
+Arrange utensils so that spray jets can reach surface of utensils
+(arranqe accordinq to Fiq. 2
+and Fiq. 3).
+
+
+Tall narrow receptacles are not rinsed adequately in the corner area.
+
+Do not place tall narrow receptacles too obliquely or in the corner
+area (arranqe accordinq to Fiq. 2
+and Fiq. 3).
+
+
+155 58300000157604 ara en c- 07.02.13
+
+
+Seite 74 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Fault description
+
+Cause
+
+Remedial action
+
+Detergent residue
+
+Detergent dispenser cover blocked by utensils (cover does not open
+fully).
+
+Check detergent dispenser function, detergent cover must not be
+obstructed by utensils.
+
+Do not place any utensils or aroma dispensers in the dosing
+assistant.
+
+
+Detergent dispenser cover is blocked by the tablet.
+
+Advise customer, insert tablet correctly (flat, not upright).
+
+
+Tablets used in the Quick or Short programme.
+
+-> Dissolving time of the detergent is not reached in the selected short
+programme.
+
+Advise customer, dissolving time of the tablets too long.
+
+Use detergent powder or select a more intensive programme.
+
+
+Detergent residue in final rinse; detergent-solution carry-over.
+
+Check draining, check non-return valve for leaks.
+
+
+Detergent very lumpy, washing effect and dissolving performance are
+reduced after a prolonged storage time.
+
+Advise the customer.
+
+Always insert tablet just before the programme starts.
+
+Water stains on plastic parts
+
+Droplet formation on plastic surface is physically unavoidable. Plastics
+do not store heat.
+
+After drying, substances in water are visible.
+
+- Use more intensive programme (more water changes);
+see EQ Programme overview
+
+- Note inclination when arranging utensils.
+
+- Use rinse aid, if required increase
+see EH Rinse aid.
+
+- If required, increase softening setting;
+see IB Water softening system
+
+Water residues
+
+Wrong loading
+
+Correct sequence for eliminating consider Fiq 4
+
+Coloured (yellow, orange,
+brown), easily removable, soapy
+residue in the interior
+
+Soap-like layering of ingredients of food residue and lime.
+
+Because of tolerances for combined detergents (3 in 1 or higher) can
+make it necessary to use the water softener already at a water
+hardness of 16 ° dH.
+
+Advise customer and contrary to the indication of the detergent
+manufacturer activate the water softener additionally
+
+Residue in the pull-out rails
+
+Detergent and food remnants are deposited due to design.
+
+Clean by hand,
+
+- for the upper basket use the modified pull-out rails with mat.no.
+708086
+
+- for the cutlery drawer use mat.no. 687970
+
+
+155 58300000157604 ara en c- 07.02.13
+
+
+Seite 75 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2. Coatings:
+
+
+
+Fault description
+
+Cause
+
+Remedial action
+
+Wipe-clean or water-soluble
+coatings in the container or on
+the door
+
+Detergent substances are deposited.
+
+These coatings cannot usually be removed with chemicals (appliance
+cleaner, ...).
+
+Change detergent brand.
+
+Clean appliance mechanically.
+
+
+Water softening system set marginally; fault description occurs cyclically
+“White coating on container floor”.
+
+Increase softening setting
+and change detergent if required.
+
+
+Regeneration salt on the utensils:
+
+- Leaking salt dispenser cover.
+
+- Leaking regeneration valve.
+
+Advise customer, eliminate leak.
+
+Check regeneration valve or valve seat (customer service
+programme).
+
+
+Detergent residue in the final rinse; detergent-solution carry-over.
+
+Wrong programme selected.
+
+(Quick programme selected)
+
+Check detergent dispenser function, detergent cover must not be
+obstructed by utensils;
+
+Select suitable programme.
+see ID Programme overview
+
+
+Initial clouding of glass -> can only apparently be wiped off.
+
+Damaae to utensils
+
+
+155 58300000157604 ara en c- 07.02.13
+
+
+Seite 76 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Fault description
+
+Cause
+
+Remedial action
+
+White, stubborn coatings;
+limescale on the utensils,
+container or door
+
+Detergent substances are deposited.
+
+These coatings cannot usually be removed with chemicals (appliance
+cleaner,..).
+
+Change detergent brand.
+
+Clean appliance mechanically.
+
+
+Hardness range incorrectly set or untreated water hardness greater
+than 50 °dH.
+
+Check residual hardness in the cleaning and final rinse cycles and
+set water softening system according to instructions for use.
+
+Top up salt;
+
+see ID Water softening system
+
+
+Water softening system is not being regenerated.
+
+Check function of the regeneration valve in the customer service
+programme.
+
+
+3in1 detergent or bio/eco detergent not effective enough.
+
+Set water softening system according to instructions for use;
+use separate agents (proprietary detergent, salt, rinse aid);
+see LU Water softening system
+
+Starch deposits on the utensils
+
+Underdosage of detergent (verification with Minilabor mat. no. 340070).
+
+Advise customer; increase detergent dosage, change detergent.
+
+
+Wrong programme selection (programme too weak) selected.
+
+Advise customer; correct programme selection;
+see ID Programme overview
+
+Tea or lipstick residue on the
+utensils
+
+Too low rinsing temperature.
+
+Select programme with higher washing temperature;
+see ID Eliminating faults yourself
+
+
+Too little detergent.
+
+Use suitable detergent at correct dosage.
+
+
+Utensils precleaned too intensely; sensors therefore decide on weak
+programme sequence. Stubborn soiling cannot be completely removed.
+
+Do not prerinse utensils; remove only large food remnants.
+
+Programme recommendation Eco 50°.
+
+
+Unsuitable detergent.
+
+Change detergent.
+
+Coloured (blue, yellow, brown),
+difficult to remove to non¬
+removable coatings in the
+container or on the door
+
+Film formation consisting of ingredients from vegetables
+(e.g. cabbage, celery, potatoes, noodles, ..) or the tap water
+(e.g. manganese).
+
+Can be partly removed with machine cleaner (mat. no. 311313) or
+mechanical cleaning. Coatings are harmless.
+
+
+Film formation caused by metallic components. Known for silver or
+aluminium utensils.
+
+Can be partly removed with machine cleaner (mat. no. 311313) or
+mechanical cleaning.
+
+
+155 58300000157604 ara en c- 07.02.13
+
+
+Seite 77 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3. Discolouration:
+
+
+Fault description
+
+Cause
+
+Remedial action
+
+Coloured (blue, yellow, brown),
+shimmering, difficult to remove
+to non-removable discolouration
+in the container or on the door
+
+Film formation consisting of ingredients from vegetables
+(e.g. cabbage, celery, potatoes, noodles, ..) or the tap water
+(e.g. manganese).
+
+Can be partly removed with machine cleaner (mat. no. 311313) or
+mechanical cleaning. Mechanical removal with “Vienna chalk”
+
+(mat. no. 311136) usually possible. Coatings are harmless.
+
+
+Film formation caused by metallic components. Known for silver or
+aluminium utensils.
+
+Can be partly removed with machine cleaner (mat. no. 311313) or
+mechanical cleaning.
+
+Discoloration on plastic parts
+
+Wash programme too weak.
+
+Select different wash programme;
+see ID Eliminating faults yourself
+
+
+Too low rinsing temperature.
+
+Select programme with higher wash temperature.
+
+
+Utensils precleaned too intensely; sensors therefore decide on weak
+programme sequence. Stubborn soiling cannot be completely removed.
+
+Do not prerinse utensils; remove only large food remnants.
+
+Programme recommendation Eco 50°.
+
+
+4. Streaking on glasses and cutlery
+
+
+Removable streaking on glasses
+and cutlery
+
+Glasses with metallic
+appearance
+
+Too much rinse-aid.
+
+Set rinse-aid amount to lower level;
+see ID Rinse aid
+
+
+No rinse aid added or setting too low.
+
+Add rinse aid and check dosage (recommendation level 4-5);
+see D3 Rinse aid
+
+
+Non-return valve leaking.
+
+Check non-return valve for leaks.
+
+
+Detergent residue in the final rinse. Detergent dispenser cover blocked
+by utensils (cover does not open fully).
+
+Check detergent dispenser function, detergent cover must not be
+obstructed by utensils.
+
+Do not place any utensils or aroma dispensers in the dosing
+assistant.
+
+
+Utensils precleaned too intensely; sensors therefore decide on weak
+programme sequence. Stubborn soiling cannot be completely removed.
+
+Do not prerinse utensils; remove only large food remnants.
+
+Programme recommendation Eco 50°.
+
+
+155 58300000157604 ara en c- 07.02.13
+
+
+Seite 78 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5. Damage to utensils/water-insoluble residue
+
+
+Fault description
+
+Cause
+
+Remedial action
+
+Initial or existing irreversible
+
+clouding of glass
+
+Glasses not adequately dishwasher-proof (glasses are usually only
+suitable for dishwasher).
+
+Advise the customer.
+
+Reduce main causes of glass corrosion:
+
+- Use dishwasher-proof glasses.
+
+- Avoid long steam phase (standing time after wash cycle ends).
+
+- Use programme at lower temperature.
+
+- Set water softening system according to the water hardness (if
+required one level lower);
+
+see Ca Water softening system
+
+- Use detergent with glass protection component.
+
+
+155 58300000157604 ara en c- 07.02.13
+
+
+Seite 79 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+6. Rust
+
+
+Fault description
+
+Cause
+
+Remedial action
+
+Rust marks on cutlery
+
+Cutlery not adequate corrosion-resistant. Knife blades are frequently
+more severely affected.
+
+Use corrosion-resistant cutlery.
+
+
+Cutlery infected by extraneous rust from rusting parts (metal lid,
+damaged utensils basket, etc.).
+
+Do not wash rusting parts.
+
+
+Salt content in the rinsing water too high, as salt dispenser lock not
+fastened firmly or salt was spilled while being refilled.
+
+Fasten salt dispenser lock firmly or remove spilled salt (by
+prerinsing cycle).
+
+Stains on the cutlery
+
+Large contact surfaces between cutlery and too little inclination of e.g.
+spoons prevent the water from draining and cause staining.
+
+Arrange cutlery so that there are as few contact surfaces as
+possible.
+
+(Arranqe accordinq to Fiq. 1
+and Fiq. 2).
+
+
+Coarse, micro and fine filter dirty.
+
+Clean filters;
+
+see ID Maintenance and care
+
+
+No rinse aid added or setting too low.
+
+(Combination detergents have a lower final rinsing effect than separate
+rinse aids).
+
+Add rinse aid and check dosage (recommendation level 4-5);
+see ID Rinse aid
+
+
+Hardness range incorrectly set or untreated water hardness greater
+than 50 °dH.
+
+Check residual hardness in the cleaning and final rinse cycles and
+set water softening system according to instructions for use.
+
+Top up salt;
+
+see (D Water softening system
+
+
+Minor discolouration or residue at the contact points are physically
+induced and unavoidable.
+
+Minimisation possible by means of the points stated in this section.
+
+
+155 58300000157604 ara en c- 07.02.13
+
+
+Seite 80 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figures:
+
+
+Fig 1
+
+A - Arrange knives and other sharp-edged or pointed cutlery with the blades face down to
+prevent accidental injury.
+
+
+
+B - Do not place items of cutlery on top of each other. Correct arrangement certainly aids
+stain-free cutlery.
+
+C - Arrange spoons and ladles at an incline. This will prevent accumulation of water and
+stains.
+
+
+
+Fig 2
+
+
+A - Do not place utensils on top of each other. Otherwise, parts on top will not be sprayed
+from below with adequate water.
+
+B - Avoid large contact points between utensils. This prevents food remnants and stains on
+the utensils.
+
+C - Do not overload cutlery basket. Minimise contact points between items of cutlery. This
+ensures stain-free cutlery.
+
+D - Arrange hollow receptacles in such a way that water cannot collect inside.
+
+Do not let utensils project through the utensils basket. This ensures that the spray arm is not
+blocked.
+
+
+
+
+
+155 58300000157604 ara en c- 07.02.13
+
+
+Seite 81 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Fid 3
+
+i,
+
+?>
+
+1 i| | ,
+
+i
+
+
+A - Arrange hollow receptacles in such a way that water cannot collect inside.
+
+
+pi*
+
+Ij'Ni
+
+
+
+
+
+
+
+B - Do not place utensils on top of each other. Otherwise, parts on top will not be sprayed
+from below with adequate water.
+
+C - Arrange cups and bowls at an incline. This prevents water from accumulating in their
+base area.
+
+D - Do not place hollow receptacles too obliquely and do not place directly in the corner
+area. This ensures that they can be flushed out properly.
+
+E - If appliances feature a tablet collecting tray, do not load it with utensils or aroma
+dispensers, otherwise the detergent dispenser will be obstructed.
+
+Do not let utensils (e.g. small ladles) project through the utensils basket. This ensures that
+the spray arm is not blocked.
+
+
+
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 82 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Fig 4
+
+Eliminate the baskets in the following order:
+
+1 - Lower basket.
+
+2 - Upper basket
+
+3 - cutlery drawer (optionally).
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 83 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+4.3 Electrical faults
+
+
+Fault
+
+Cause
+
+Fault correction
+
+Low salt indicator is
+constantly lit.
+
+Salt tablets used.
+
+Advise customer: do not use salt tablets.
+
+Appliance with Piezo
+operating module and
+activated emotion light
+can’t be switched on any
+longer.
+
+After opening the door,
+emotion light shines. The
+operating module and
+display are without
+function.
+
+Software bug in power module.
+
+FD 9006 - 9008
+
+Software update by “flashing” the power module.
+
+If a software update is not possible because of
+organizational or technical reasons, the power module
+has to be exchanged.
+
+
+
+
+
+4.4 Mechanical faults
+
+
+Fehler
+
+Ursache
+
+Fehlerbehebung
+
+Door cannot be closed.
+
+Catch locked by the door lock.
+
+Close door firmlv until the lock is functioninq normallv
+again.
+
+Cutlery drawer clamps
+
+FD 9006 to FD 9010 incl.
+
+Change the pull out rails of the cutlery drawer (Mat.Nr.
+668719).
+
+
+155 58300000157604 ara en c- 07.02.13
+
+
+Seite 84 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+4.5 Leaks
+
+
+Fault _ Cause _
+
+Leakage under heat Expansion opening does not bolt correctly,
+exchanger
+
+
+Fault correction _
+
+Consider the sequence when assembling the heat
+exchanger:
+
+• See also to chapter „ replacing heat
+exchanger”
+
+
+Leakage under water
+storage tank
+
+
+Duct opening does not bolt correctly
+
+
+Consider the sequence when assembling the water
+storage tank:
+
+- See also to chapter „ replacing water storage
+tank”
+
+
+Error E:15 generated from
+leakage under water
+softener in
+FD 9110-9205.
+
+
+Minimal leakage in the water softener can generate error
+E:15 after many wash cycles.
+
+
+
+Change water softener complete:
+
+See also to chapter „ replacing water softener
+system”
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 85 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+4.6 Dishwasher functions / Software
+
+
+Fault
+
+Cause
+
+Fault correction
+
+After switching on the dish
+washer, it begins with ECO
+50 programme.
+
+With Kl 59 a new software is implemented. The default
+“start program” is always ECO, no matter which programme
+was chosen in the last washing cycle.
+
+Advise customer: EU-directive (EU1275 / in 2008,
+conformance index 011) specify this programming.
+
+
+
+
+
+155 58300000157604 ara en c- 07.02.13
+
+
+Seite 86 von 189
+
+
+
+
+
+
+
+
+
+
+
+5 TEST AND REPAIR
+
+
+5.1 Testing water hardness in the appliance
+
+
+Some faults require that the water hardness is determined in the
+appliance. Check the following beforehand:
+
+Is regeneration salt used?
+
+Has regeneration salt been added?
+
+Is the water softening system switched on?
+
+Has the correct degree of hardness been switched on?
+
+Does the customer use tablets (which ones)?
+
+5.1.1 Testing while the water softening system is active
+
+
+Start test programme and let the appliance fill up to the first pause,
+checking visually.
+
+Determine water hardness in the appliance using the water hardness
+test.
+
+Approx. 5° to 7° dH should be measured provided the water softening
+system is intact and regeneration cycles have been set correctly.
+
+If the value is significantly higher, test the water softening system.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+5.1.2 Operating the appliance with the water softening system
+
+switched off
+
+
+If the water softening system is deactivated, detergent tablets with salt
+replacement substances should be used. Note what is written on the
+packaging.
+
+The chemical components of multifunction tablets bind the limescale
+in the water to themselves. These are effective up to approx. 21° dH.
+Note the product description of the manufacturer.
+
+Test the water hardness of the supply water.
+
+
+5.1.3 Advising the customer
+
+
+If the water hardness is above the range within which the utilised
+tablets have a softening effect, advise the customer to use the
+regeneration system with regeneration salt.
+
+If the customer uses tablets without salt replacement substances,
+suggest that special salt is used.
+
+The appliance must be set correctly.
+
+
+Seite 87 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.2 Removing/installing the appliance
+
+
+5.2.1 Required tools
+
+
+Tools:
+
+Material number:
+
+Special tool for threaded ring on
+the salt dispenser; cover on the
+expansion opening; exhaust air
+channel, water storage tank,
+water inlet bolt.
+
+341805
+
+
+5.2.2 Removing water
+
+
+► To drain the heat exchanger and water storage tank, start Eco xx
+programme. After checking the water impeller turn off the tap. Heat
+exchanger and water storage tank are drained. Then reset to pump
+out the residual water.
+
+► Using the suction syringe, remove remaining water from the pump
+sump.
+
+
+
+Dish washer with zeolite additional heating
+system
+
+► With devices with zeolite additional heating
+system must be taken residual waters out of
+the equipment inside. Equipment residual
+water into the zeolite container, can be
+destroyed the material contained in it.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 88 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.3 Testing/replacing the door sensor
+
+
+Requirement:
+
+► Outer door removed.
+
+► Fascia removed.
+
+► Right side panel removed.
+
+5.3.1 Measuring the voltage
+
+► Very carefully remove the plug from the door sensor. Do not pull
+on the wires.
+
+► Measure voltage on both contact of the power cord.
+
+► If 13.5 V DC is supplied to door sensor, the power module and the
+connection cable works properly -> replace door sensor.
+
+► If this voltage is not applied, measure the voltage on the power
+module.
+
+► No voltage -> replace power module.
+
+► Voltage available -> measure resistance of the connection cables
+between power module and the connections of the component.
+Rectify interruption.
+
+
+Measure voltage on the module
+
+I J ► When the plug is connected, the supply voltage can
+
+be measured from the front on the two yellow wires
+on the power module. When the plug is removed,
+the main switch is inoperative.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+5.3.2 Removal
+
+
+
+1. Door sensor.
+
+2. Loosen the two Torx 10 screw on the side of the door closure
+recess.
+
+
+Panel of door closure recess
+
+J ► The panel of the door closure recess may become
+detached when the door sensor is removed. Hold
+firmly.
+
+
+5.3.3 Installation
+
+
+Installation is in reverse sequence.
+The plugs are coded.
+
+
+Seite 89 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.4 Testing dispenser electrically
+
+
+Requirement:
+
+► Outer door removed.
+
+5.4.1 Measuring the coil
+
+
+
+3. Disconnect plug-and-socket connection.
+
+Measure resistance on the coil.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Technical specifications EU:
+
+
+Pulse voltage of coil:
+
+320 V
+
+Frequency:
+
+DC
+
+Resistance:
+
+11 kQ ± 1 kQ
+
+Rinse aid capacity:
+
+80 ml
+
+Rinse aid amount at setting 1-6
+
+1 ml per setting
+
+
+Technical specifications USA:
+
+
+Pulse voltage of coil:
+
+165 V DC
+
+Resistance:
+
+2,67 kQ ± 210 Q
+
+Rinse aid capacity:
+
+80 ml
+
+Rinse aid amount at setting 1-6
+
+1 ml per setting
+
+
+Technical specifications EA (East Asia):
+
+
+Pulse voltage of coil:
+
+280 V DC
+
+Resistance:
+
+8,4 kQ ± 800 Q
+
+Rinse aid capacity:
+
+80 ml
+
+Rinse aid amount at setting 1-6
+
+1 ml per setting
+
+
+Technical specifications TC:
+
+
+Pulse voltage of coil:
+
+155 V DC
+
+Resistance:
+
+2,67 kQ ± 210 Q
+
+Rinse aid capacity:
+
+80 ml
+
+Rinse aid amount at setting 1-6
+
+1 ml per setting
+
+
+Seite 90 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.5 Checking EmotionLight (optionally)
+
+
+Requirement:
+
+V Side panel on right removed
+
+V Top cover of power module removed
+
+
+
+1. Loosen plug-and-socket connection and measure voltage at power
+module contacts K10.10.5-6
+
+Technical specifications:
+
+
+Supply voltage:
+
+
+13,5 V DC
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 91 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.6 Testing the regeneration valve electrically
+
+
+Requirement:
+
+► Side panel on left removed.
+
+5.6.1 Measuring the coil
+
+
+
+4. Disconnect plug-and-socket connection and measure the
+resistance.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Technical specifications EU:
+
+
+Nominal voltage:
+
+230-240 V
+
+Frequency:
+
+50/60 Hz
+
+Resistance:
+
+2 kQ ± 500 Q
+
+
+Technical specifications USA:
+
+
+Nominal voltage:
+
+120-127 V
+
+Frequency:
+
+60 Hz
+
+Resistance:
+
+660 Q ± 10%
+
+
+Technical specifications TC:
+
+
+Nominal voltage:
+
+110V
+
+Frequency:
+
+60 Hz
+
+Resistance:
+
+550 Q ± 10%
+
+
+Seite 92 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.7 Testing water storage tank valve electrically
+
+
+Requirement:
+
+► Side panel on right removed.
+
+5.7.1 Measuring the coil
+
+
+
+1
+
+
+1. Disconnect plug-and-socket connection and measure the
+resistance of the Aktuator-PTC-valve.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Technical specifications:
+
+
+Nominal voltage:
+
+110-240 V
+
+Frequency:
+
+50/60 Hz
+
+Resistance:
+
+800-1200 Q/20°C
+
+
+Seite 93 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.8 Testing Aquastop valve electrically
+
+
+
+1. Loosing locking lever
+
+2. Fold the Cover with the inlet hose outward.
+
+
+Technical specifications EU:
+
+
+Nominal voltage:
+
+220 ~ 240 V
+
+Frequency:
+
+50/60 Hz
+
+Resistance:
+
+4.2 kQ ± 1 KQ
+
+
+Technical specifications TC / USA:
+
+
+Nominal voltage:
+
+110- 127 V
+
+Frequency:
+
+60 Hz
+
+Resistance:
+
+990 Q ± 50 Q
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+1. Disconnect plug-and-socket connection and measure the
+resistance.
+
+
+Seite 94 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.9 Testing the heating pump
+
+
+
+123456
+
+"4" *r^Tl r7 J *| l
+
+
+5.9.1 Measuring the heater resistance
+
+
+The heater resistance is measured on the heating contacts of the
+heating pump.
+
+Measured values when heater intact EU:
+
+
+Contact 2-3:
+
+approx. 19 Q ± 2 Q
+
+Measured values when heater intact TC / USA:
+
+Contact 2-3:
+
+ca. 8,9 Q ± 2 Q
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+5.9.2 Measuring NTC resistance
+
+
+The NTC resistance value is measured on the heating contacts of the
+heating pump.
+
+Measured values when NTCs intact and at 25 °C:
+
+
+Contact 4-5:
+
+approx. 10 KQ ± 1 KQ
+
+Contact 5-6:
+
+approx. 10 KQ ± 1 KQ
+
+Contact 4-6:
+
+approx. 20 KQ
+
+Measured at 25 °C
+
+
+
+
+Resistance measurement of the NTCs
+
+► The measurement of the NTC must result in
+a symmetrical value.
+
+
+Seite 95 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.9.3 Measuring winding resistance of the BLDC motor
+
+
+
+Measure winding resistance at 25°
+heating pump.
+
+on the winding contacts of the
+
+Technical specifications:
+
+
+Resistance:
+
+approx. 41.5 Q ± 4 Q
+or
+
+approx. 53.5 Q ± 4.5 Q
+according to manufacturer
+
+Technical specifications:
+
+Resistance:
+
+12 Q bis 14 Q
+
+
+Resistance measurement
+
+► The resistance values are approx, values.
+There must be symmetry for all measurements
+(same resistance values).
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 96 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.10 Testing the drain pump
+
+
+
+5.10.1 Measuring winding resistance of the BLDC motor
+
+
+Measure winding resistance on the winding contacts.
+
+
+Technical specifications:
+
+
+Resistance:
+
+
+approx. 80,5 fi±5Q
+
+
+
+Resistance measurement
+
+► The resistance values are approx, values.
+There must be symmetry for all measurements
+(same resistance values).
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 97 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.11 Testing the water points electrically
+
+
+Requirement:
+
+► Side panel on right removed.
+
+5.11.1 Measure water points motor (simple measurement)
+
+
+
+. ,-r '; riis: 1 !
+
+.t
+
+
+•Li
+
+u
+
+L
+
+K
+
+
+In
+
+pH
+
+
+
+■
+
+■
+
+■
+
+
+1. Disconnect plug X2 from power module and measure resistance
+on the wires for the water points motor, contact 3 and 4.
+
+If the resistance value is <», check wires for interruptions and measure
+directly on the water points motor.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Technical specifications EU:
+
+
+Nominal voltage:
+
+230-240 V
+
+Power input:
+
+7 W/4W
+
+Frequency:
+
+50/60 Hz
+
+Resistance:
+
+6,0 kQ ± 800 Q
+
+or
+
+4,6 kQ ± 800 Q
+
+Depending on
+manufacturer
+
+Speed:
+
+4-5 min' 1
+
+
+Technical specifications TC / USA:
+
+
+Nominal voltage:
+
+120 V
+
+Power input:
+
+5 W
+
+Frequency:
+
+50 / 60 Hz
+
+Resistance:
+
+5,9 kQ ± 800 Q
+
+Or
+
+4,7 kQ ± 800 Q
+
+Depending on
+manufacturer
+
+Speed:
+
+5/6 min' 1
+
+
+Seite 98 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.11.2 Measuring water points motor (on the component)
+
+
+Requirement:
+
+► Rinsing tank folded down.
+
+
+
+Measured values, see table.
+
+
+5.11.3 Water points pulse transmitter
+
+
+The water points pulse transmitter cannot be tested. Measure the
+resisitance of the feed cable.
+
+If there is a fault on the pulse transmitter, the water points run
+continuously. There are no initialisation pulses.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 99 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.12 Testing the piezo electronics
+
+
+Requirement:
+
+V Fascia removed
+
+
+DANGER
+
+
+Exposed live parts
+
+Danger to life caused by electric shock!
+
+► Disconnect the appliance from the power supply.
+
+► Do not touch housing, frame or components.
+
+► Use residual-current-operated circuit-breaker if tests
+have to be conducted while the appliance is live.
+
+► Ensure that the resistance of the protective conductor
+does not exceed the standardised values.
+
+
+A
+
+A CAUTION
+
+
+✓ / \
+
+Voltage peaks with the release/connecting the plug
+contacts
+
+Destruction of the control module or the piezo power
+supply unit (optional) by net potential on the ground
+wire of the bus system
+
+► Disconnect the appliance from the power line before
+release/connecting plug connectors.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+The piezo power supply unit supplies the piezo electronics and the
+display on the outside with power and data.
+
+Faults can be localised depending on fault characteristics.
+
+Components must be tested in succession according to the circuit
+diagram.
+
+Defective components can be monitored with limitations only.
+
+On
+
+► plug XI the mains voltage can be measured and on
+
+► plug X2 the supply voltage of the bus line (13,5V DC)
+can be measured.
+
+
+-C
+
+-c
+
+-c
+
+-G
+
+—Q
+
+-C
+
+
+When both voltages are applied, the LCD display should be lit for the
+functioning piezo power supply unit. If the bus connection is in working
+order, this is indicated by a display.
+
+If operating function is not possible and there is no remaining running
+time display, check whether the LCD display is functioning.
+
+No LCD display: Try replacing piezo power supply unit
+
+LCD display active: Try replacing piezo operating unit.
+
+
+
+1
+
+
+iiiiiiiui
+
+X6
+
+
+X4
+
+GND
+
+
+Bu:
+
+
+X3
+
+
+1
+
+
+
+
+XS
+
+
+Piezcnefctail/Rezo pow^r gupp-y
+
+
+Bus X2
+
+
+XI
+
+
+1
+
+
+1
+
+
+
+
+
+
+Seite 100 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.13 Power cord
+
+
+2 strong catch mechanisms on the sides prevent the plug from
+becoming loose or coming out of the appliance.
+
+5.13.1 Installation
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+5.13.2 Removal
+
+
+Disconnect the power cord from the appliance by carefully moving it
+up and down (not sideways!!) and simultaneously pulling the
+appliance plug.
+
+
+
+Seite 101 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.14 Replacing feed pipe
+
+
+
+5.14.1 Removal
+
+
+1. Tug the lower spray arm slightly and pull off the feed pipe.
+
+2. Unscrew both Torx screws on the pump sump.
+
+3. Loosen catch mechanisms in the area of the coupling point.
+
+4. Carefully loosen top catch mechanisms on the roof sprinkler
+(optionally) using a small flat-blade screwdriver.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+5.14.2 Installation
+
+
+Installation is in reverse sequence.
+
+
+Seite 102 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.15 Smooth running pull-out rail for top basket
+(optional)
+
+5.15.1 Removal
+
+
+Fixing brackets may break off
+
+► Carefully bend fixing brackets. If the fixing bracket
+breaks, the appliance can no longer be repaired.
+
+► Slightly bend open both fixing brackets with a screwdriver
+
+► Press pull-out rail backwards and remove inwardly
+
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+5.15.2 Installation
+
+
+► Bend back fixing brackets
+
+► Insert pull-out rail and press forwards until it engages
+
+
+
+Seite 103 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.16 Removing the worktop
+
+
+5.16.1 Removal
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+1. Remove two screws at rear.
+
+2. Press up both locking levers under the worktop.
+
+3. Lift the front of the worktop slightly.
+
+4. Push back the worktop and lift off.
+
+
+Seite 104 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.16.2 Installation
+
+
+
+1. Lock back of worktop into the guides with the retaining lugs.
+
+2. Push forwards.
+
+3. Press down front of worktop until both locking levers click into
+position.
+
+4. Screw the two screws back in again.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 105 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.17 Installing optional elements in the baskets
+
+
+Optional elements can be fitted in the baskets.
+
+
+5.17.1 Tablet chute 86 cm model 614935
+
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+Seite 106 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.17.2 Cup support clip618565
+
+
+When washing cups, the cup support clip can be folded up. The
+additional inclined position reduces the accumulation of water on the
+underside of the cup. In the case of tall glasses it is recommended to
+fold down the cup support clip.
+
+If top baskets feature optional plastic inserts, these must be removed
+first.
+
+
+
+Engage cup support clips.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Opening the clips:
+
+
+
+Seite 107 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Positioning the utensils:
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+5.17.3 Gastronorm insert holder
+
+
+
+Seite 108 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.17.4 Setting up vario cutlery drawer plus - optional from
+10/2011 on
+
+
+Only the disassembly of flexible elements of the vario cutlery drawer
+plus is shown. The assembly takes place in reverse order. Plastic
+parts are to be engaged evenly and examined for tightness.
+
+Remove handle:
+
+
+
+Bend latches inward.
+Remove handle upward.
+
+
+Press the lateral plastic inserts outward.
+Pull it upward from the framework.
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 109 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Bend guide straps carefully outward.
+Pull flip tines from the laughter.
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Press the metal frames from the mounting plates in front.
+Push to the rear from the guidance.
+
+
+
+Seite 110 von 189
+
+
+
+
+
+
+
+
+5.18 Installing childproof lock
+
+
+Requirement:
+
+► Worktop removed
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 111 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.19 Replacing / resetting door lock
+
+
+Requirement:
+
+V Worktop removed or
+
+V appliance pulled out as far as rinsing tank frame.
+
+
+5.19.1 Removal
+
+
+
+1. Straighten metal brackets on right and left of the door lock.
+
+2. Lift off door lock.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+5.19.2 Installation
+
+
+
+1. Insert the new door lock.
+
+2. Bend in the two metal brackets again to secure the door lock.
+
+5.19.3 Reset
+
+
+If the snap lock is locked manually (if required when using the
+transparent diagnosis door), the system must be released again.
+To do this, close the door firmly.
+
+
+A strong mechanical resistance must be overcome!
+
+
+Seite 112 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.20 Replacing side panels
+
+
+Requirement:
+
+V Remove worktop (if fitted).
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+5.20.1 Removal
+
+1. Loosen screws of the side panel on the front side.
+
+2. Fold out the upper side of the side plate.
+
+3. Push down the side panels and detach from the retaining lugs of
+the base pan.
+
+
+Seite 113 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.20.2 Installation
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+Installation
+
+1. Attach the side panel to the catches of the appliance underside.
+
+2. Press evenly onto the appliance.
+
+3. Screw together side wall.
+
+
+Seite 114 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.21 Removing outer door
+
+
+
+5.21.1 Removal
+
+
+Remove outer door by removing the 3 screws on each side of the
+inner door.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Panel screws
+
+
+I
+
+► It is not necessary to remove the topmost 6 screws
+in order to remove the outer door.
+
+► Take hold of the sides of the outer door to prevent
+it falling down.
+
+
+
+Seite 115 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.21.2 Installation
+
+
+Position insulating mats and force sensors.
+
+Close inner door but do not engage.
+
+1. Push outer door with the upperside at an angle under the fascia.
+
+2. Press outer door onto the inner door.
+
+With the door open slightly, screw together from inside.
+
+
+
+Panel screws
+► Use 4x11 mm screws.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 116 von 189
+
+
+
+
+
+
+
+
+5.22 Variable hinge - installation, optional
+
+
+
+Note Installation height
+
+► Before pulling the dish washer out of installation
+mark the installation hight.
+
+(e.g.: distance (a) between floor to lower edge of
+the dish washer).
+
+► The equipment must be aligned in the same
+height before assembly the furniture front
+
+
+Example:
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+5.22.1 Removal
+
+
+Requirement: base panel removed
+
+
+
+1. Pull appliance out of the installation cavity.
+
+
+Seite 117 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. Remove 4 screws.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+Seite 118 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. Loosen lock screws (3 ~ 5 rounds).
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+1. Raise furniture door and
+
+2. push it upwards till the upper slide is out of the guide.
+
+
+Seite 119 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. Remove screws.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+1. Remove 6 housing screws from the front door
+
+
+Seite 120 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. Pull outer door slightly away from the appliance.
+
+2. Carefully remove downwards.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+1. Move hinge upside
+
+2. Remove both slideelements from the conduct
+
+
+Seite 121 von 189
+
+
+
+
+
+
+
+
+
+
+5.22.2 Installing outer door
+
+
+
+1. Insert both slideelements to the conduct
+
+2. Move hinge upside
+
+
+
+Position of the screws
+
+When reusing the sliding elements observe the correct
+screw position the structure (see chapter: Mounting
+furniture journal)
+
+^ Make sure that the upper and lower sliding elements slide in
+the metal outer door correctly
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+1. Insert outer door from below into the inner door.
+
+2. Press outer door towards the appliance.
+
+
+Seite 122 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. Mount the joint on the hinge side plate and screw in from below.
+
+Installation
+
+^ ► Make sure that the joint is properly inserted into
+
+the nose with the hinge.
+
+2. Screw from below
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+
+
+Screws
+
+► Use 4x11 mm screws.
+
+
+1. Assemble outer door with 6 housing screws.
+
+
+Seite 123 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.22.3 Installing furniture door
+
+
+When installing the door for the first time, attach the 4 retaining
+elements to the furniture door as described in the installation
+instructions.
+
+
+Dimensions for 81 cm models:
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Dimensions for 86 cm models:
+
+
+
+
+rr\m.
+mm
+
+
+1. Mark installation points exactly with 2 mm drill bit attach 4 retaining
+elements exactly.
+
+
+Seite 124 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Incorrect marking and attachment!
+
+Destruction of the furniture door
+
+► The attachment points of the retaining element
+must be observed exactly. If the 4 retaining
+elements are attached unevenly or slanted,
+the furniture door may jam when it is being
+opened or closed.
+
+► The screw fittings of the hand grip must always
+be countersunk.
+
+
+
+Countersink screw fittings of the hand grips.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+To ensure the the correct assembly height, the measures (b) and (c)
+must agree.
+
+Condition: Equipment correctly aligned
+
+
+
+The distance (b) from the upper edge of the neighbouring front to the
+clamping screw of the glider must correspond to the distance (c) from
+the upper edge of the furniture sheet up to the middle of the
+connection clip.
+
+
+
+Tolerance
+
+► Disagree the dimensions, the height of the
+connection clip must be adapted!
+
+
+Seite 125 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Up to and including FD 9205
+(Primary system)
+
+
+Incorrect position of the locking screws!
+
+Destruction of the retaining elements or the sliding
+elements on the articulated joints.
+
+► The locking screws must be unscrewed a long
+way before the furniture door can be attached.
+The receiving gap in the sliding elements must be
+free to prevent the retention lugs from catching or
+CAUTION being blocked.
+
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Check the locking screws. The guide part cannot be positioned
+securely unless the gap between the sliding elements is free.
+The screws must be unscrewed far enough.
+
+
+
+1 Guide part
+
+2 Slider
+
+
+The guide part has to be positioned in such a way in the sliding
+elements, that the locking screw is in the centric recess.
+
+
+Seite 126 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+From FD 9205 on
+(Modified system)
+
+
+
+The screw must be screwed in, but not fixed.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+For all FD:
+
+
+
+
+1. Insert sliding elements correctly into the guides.
+
+2. Press furniture door onto the outer door. Carefully lower furniture
+door as far as the stop.
+
+
+Seite 127 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Mounting by using screws
+
+► The long screws, which are used in solid
+furnitures, are not required anymore!
+
+The mobile system can be damaged by fixing the
+furniture sheet.
+
+VORSICHT
+
+
+
+
+1. Align furniture door.
+
+2. Tighten 2 locking screws by hand.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+1. Position decorative strips.
+
+2. Screw on decorative strips.
+
+
+Seite 128 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. Install appliance and
+
+2. install base panel.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+Seite 129 von 189
+
+
+
+
+
+
+
+
+
+
+
+5.23 Replacing the dispenser
+
+
+Requirement:
+
+► Outer door or decor panel removed.
+
+
+1
+
+
+1
+
+
+1
+
+
+
+5.23.1 Removing the dispenser
+
+
+1. Take cable duct out of the catches.
+
+2. Loosen plug-and-socket connection.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+
+CAUTION
+
+
+Sharp-edged sheet-metal parts!
+
+Risk of injury
+
+► Wear protective gloves.
+
+
+5.23.2 Removal
+
+
+1. Carefully bend sheet-metal brackets away from the dispenser and
+press dispenser carefully inwards and ensure that it does not fall
+into the appliance.
+
+
+Seite 130 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.23.3 Installation
+
+
+
+1
+
+1
+
+1
+
+
+1
+
+
+
+Before installing the dispenser, bend back sheet-metal brackets to
+the initial position.
+
+
+1. Engage dispenser evenly in the door and ensure that all 8 catch
+mechanisms have engaged.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+1. Install cable guide.
+
+2. Re-attach plug-and-socket connection.
+
+
+Seite 131 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.24 Installing the detergent cover
+
+
+
+1. Attach long end of spring to the dispenser.
+
+2. Attach short end of spring to the detergent cover.
+
+3. Press cover into the dispenser.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 132 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.24.1 Replacing EmotionLight (optionally)
+
+
+Requirement:
+
+V Worktop (optional) removed
+
+V Side panel on right removed
+
+
+5.24.2 Removal
+
+
+
+1. Remove both LEDs
+
+2. with holder from the rinsing tank.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+1. Loosen plug-and-socket connection. (Carefully expose ribbon
+cable.)
+
+
+5.24.3 Installation
+
+
+1. Re-attach plug-and-socket connection. (Carefully lay ribbon cable
+behind the hinge plate.)
+
+
+Seite 133 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. Insert LEDs into the frame of the rinsing tank.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 134 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.25 Replacing infolight
+
+
+
+Infolight
+
+If the Infolight must be exchanged, be examined
+damming mat and cable run and adapted if necessary
+
+
+
+Squeeze noses carefully together.
+Remove Infolight to the door center.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+In case of a defect the Infolight is to be renewed completely.
+
+With the installation the cutout of the damming mat and the cable run
+are to be examined. If the damming mat still is in the form such as
+illustration 1, this 15mm is to be cut out further, sees illustration 2.
+
+This is valid only for fully integrated devices without Piezooperation.
+
+
+
+Illustration 1: Cut out damming mat to FD 8810 and devices with Piezooperation
+
+
+
+Seite 135 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Replacing TimeLight
+
+In case of a defect the Infolight is to be renewed completely.
+
+To disassembly bend the latches (1) easily outward.
+
+Pull the TimeLight module upward from the guidance (2).
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Bend the latches (1) back before installation.
+
+Push the TimeLight module back into the guidance (2)
+
+
+
+Seite 136 von 189
+
+
+
+
+
+
+
+
+5.26 Replacing the fascia
+
+
+V Outer door (if fitted) removed.
+
+
+
+5.26.1 Preparation:
+
+
+1. Remove wires on left and right from the bushings.
+
+2. Remove wire from rinse-aid sensor.
+
+3. Remove earth wire if fitted.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Note
+
+► When loosening the last screw, hold the fascia with
+one hand. It is no longer secure and may fall down.
+
+► Use 4x16 mm screws.
+
+
+
+Seite 137 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.26.2 Removal
+
+
+Open door.
+
+Loosen upper 6 screws.
+
+Remove fascia.
+
+5.26.3 Installation
+
+1. Fix fascia to the inner door and then screw in the 6 screws.
+
+2. Re-attach plug-and-socket connections.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 138 von 189
+
+
+
+
+
+
+5.27 Replacing the door springs
+
+
+V Corresponding side panel removed.
+
+Different spring systems
+
+► Two different spring systems are used. Both of
+them are described in this chapter.
+
+
+
+5.27.1 Removal (Spring system I)
+
+
+
+4. Remove cord guide cover outwards.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+1. Open door slightly.
+
+2. Grip tension cord with flat-nosed pliers.
+
+3. Close door.
+
+
+Seite 139 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Remove cord system with spring (1), cord (2), deflection lever (3) and
+holder (4) forwards.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+5.27.2 Table of springs (spring system I):
+
+
+
+Version:
+
+Height:
+
+Colour:
+
+Mat.-Nr:
+
+Weihgts of
+
+furniture
+
+door:
+
+Max.
+
+Fully
+
+86,5 cm
+
+Light Blue
+
+623843
+
+3,0 Kg to
+
+1 1
+
+integrated
+
+(39dB)
+
+
+
+10 Kg
+
+
+Fully
+
+integrated
+
+86,5 cm
+
+Pink
+
+611340
+
+3,0 Kg to
+
+10 Kg
+
+
+Integrated
+
+86,5 cm
+
+Green
+
+611339
+
+2.5 Kg to
+
+8.5 Kg
+
+
+Fully
+
+integrated
+
+81,5 cm
+
+Black
+
+611338
+
+2.5 Kg to
+
+8.5 Kg
+
+
+Integrated
+
+81,5 cm
+
+Blue
+
+611337
+
+2.5 Kg to
+
+8.5 Kg
+
+
+Free
+
+standing;
+
+Build
+
+under
+
+86,5cm+
+81,5 cm
+stainless
+steel
+
+Red
+
+611336
+
+
+Min.
+
+Free
+
+standing;
+
+Build
+
+under
+
+81,5 cm
+
+Yellow
+
+611335
+
+
+
+
+► The door springs can be identified by a coloured dot
+on the rear of the appliance.
+
+► The door springs must be replaced in pairs only!
+
+► Do not install different springs!
+
+► The same colour coding must be used on the right
+and left!
+
+
+Seite 140 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.27.3 Assembling
+
+
+
+2 1
+
+
+Insert tension cord to the spring (1) and fix it in the notch of the base
+pan (2).
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Tension cord holder
+
+
+
+► The tension cord holder must be attached as
+illustrated in order to prevent friction on the base
+pan.
+
+
+
+1. Fix tension cord holder in the notch of the base pan. The cord
+system is automatically attached to the door lever.
+
+
+Seite 141 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.27.4 Removal (Spring sytem II)
+
+
+See Removal Spring System I
+
+5.27.5 Table of springs (Spring system II)
+
+
+Table of springs
+
+
+
+► Do not use springs of 45 cm models.
+
+
+
+Version:
+
+Height:
+
+Colour:
+
+Mat.-Nr:
+
+Weihgts of
+
+furniture
+
+door:
+
+Max.
+
+Min.
+
+Fully
+
+Integrated
+
+86,5 cm
+(39dB)
+
+Light blue
+
+659341
+
+3,0 Kg to
+
+10 Kg
+
+Fully
+
+Integrated
+
+86,5 cm
+
+Pink
+
+626664
+
+3,0 Kg to
+
+10 Kg
+
+Integrated
+
+86,5 cm
+
+Green
+
+659340
+
+2.5 Kg to
+
+8.5 Kg
+
+Fully
+
+Integrated
+
+81,5cm
+
+Black
+
+626662
+
+2.5 Kg to
+
+8.5 Kg
+
+Integrated
+
+81,5 cm
+
+Blue
+
+626665
+
+2.5 Kg to
+
+8.5 Kg
+
+Free
+
+standing;
+
+Build
+
+under
+
+86,5 cm
++ 81,5
+cm
+
+Stainless
+
+steel
+
+Red
+
+659339
+
+
+Free
+
+standing;
+
+Build
+
+under
+
+81,5 cm
+
+Yellow
+
+626667
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+► The door springs can be identified by a coloured dot
+on the rear of the appliance.
+
+► The door springs must be replaced in pairs only!
+
+► Do not install different springs!
+
+► The same colour coding must be used on the right
+and left!
+
+
+5.27.6 Installing door spring
+
+
+
+
+i
+
+
+2
+
+M
+
+Spring
+
+2
+
+Notch
+
+
+Install cord system in reverse order. Fix the spring in the providet
+holder of the base pan.
+
+If spring is broken (1) or tension cord is torn and if it is
+suspected in general that the plastic holder (2) sprayed
+on the container is damaged:
+
+► Attach new spring with the metal retaining plate
+enclosed with the spare part!
+
+
+
+Seite 142 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1
+
+
+
+p
+
+ll
+
+i
+
+
+
+\\
+
+JL
+
+
+
+
+
+
+^1
+
+I
+
+'}
+//
+//
+
+
+i
+
+k_/"^
+
+
+'i
+
+
+1
+
+
+Metal retaining plate
+
+
+Spring
+
+
+Attach metal retaining plate to spring.
+
+
+
+Noises
+
+When converting or replacing the spring, ensure in particular
+that the front plastic holder is correctly repositioned; otherwise
+it may cause noises on the side panel.
+
+Place plastic holder correctly in the base group.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+Hammer metal retaining plate into designated groove in base group.
+
+
+Seite 143 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Seite 144 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.28 Replacing water inlet
+
+
+Requirement:
+
+► Left side panel removed
+
+► Water inlet emptied
+
+
+5.28.1 Removal of water inlet
+
+
+
+1
+
+Expansions opening-nut
+
+3
+
+Waterinlet connection
+
+2
+
+Cover, water inlet
+
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+Markierung
+
+
+1. Mark the installation position of the expansion opening nut and
+remove expansion opening nut.
+
+2. Remove cover cap (optional).
+
+3. Remove waterinlet connection.
+
+
+Seite 145 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1 Water supply hose with clamp 3 Catch mechanism
+
+
+2 | Impeller wheel counter with cover
+
+
+155 58300000157604 ara en c- 07.02.13
+
+
+1. Bend out the guard cover of the impeller wheel counter and
+remove plug connection.
+
+2. Loosen hose clamp on the water supply and remove supply hose.
+
+3. Carefully pull water inlet forwards. In doing so, detach from the
+holder on the rear of the appliance and remove.
+
+
+
+After prolonged operation the water inlet may
+become stuck to the bitumen insulation and be
+difficult to remove.
+
+
+Seite 146 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.28.2 Mounting water inlet
+
+
+
+Assembly sequence
+
+► The assembly sequence described here is to be
+kept.
+
+
+
+Prevent leakage
+
+► Avoid squeezings of the connections to the
+Water softener and water drain hoses
+
+
+1. Insert the water inlet to the connections of water softener and drain
+hoses.
+
+2. Slip water inlet hose to water inlet and fix it with the clamp.
+
+3. Press the water inlet to the container.
+
+4. Lock the water inlet on the container.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+Leakage
+
+► Pay attention to the correct position of the sealing
+in the expansion opening.
+
+
+
+1. Tighten the expansion opening nut to the marking.
+
+2. To prevent leakage, around the value + 3 hours (1/4 revolution)
+continue to tighten.
+
+3. Mount and tighten water inlet connection.
+
+4. Push cover cap (optionally) to water inlet connection.
+
+5. Connect the wheel counter with the electrical plug.
+
+
+Seite 147 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.29 Replacing flow sensor
+
+
+Requirement:
+
+► Side panel on left removed
+
+
+
+Risk of breakage
+
+► Do not bend or kink boards with a flow sensor in
+the flask!
+
+► Component is very sensitive!
+
+
+Carefully bend out the plastic flap on the heat exchanger / water inlet.
+Loosen plug-and-socket connection
+
+1. Take complete board with flow sensor out of the catch
+mechanisms.
+
+2. Unpack new flow sensor, take board out of transportation safety
+device and dispose of holder.
+
+3. Carefully attach new board to the heat exchanger / water inlet.
+Reconnect power supply and bend back plastic flap.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+Seite 148 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.30 Replacing liquor reservoir
+
+
+Requirement:
+
+► Right side panel removed.
+
+► Liquor reservoir drained.
+
+
+5.30.1 Removal of liquid reservoir
+
+
+
+1 Steam vent nut
+
+
+p
+
+
+
+
+
+
+■L
+
+
+
+
+2
+
+
+
+
+
+NX/
+
+
+\ l P-TA
+
+r. \ tfA.
+
+
+1. Tag the steam vent nut in mounting position.
+
+2. Remove the steam vent nut.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+■ ■■rrtiPi
+
+
+1
+
+Catch mechanism
+
+3
+
+inlet/drainage hose
+
+2
+
+Holder
+
+4
+
+Actuator
+
+
+1. Loosen catch.
+
+2. Loosen catch and remove liquor reservoir forwards.
+
+3. Remove inlet/drainage hose.
+
+4. Disconnect electrical connection to actuator..
+
+
+Seite 149 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.30.2 Mounting liquor reservoir
+
+
+1. Insert the liquor reservoir to the catch.
+
+2. Fix the liquor reservoir to the holder.
+
+
+
+Leakage
+
+► Pay attention to the correct position of the sealing
+in the container opening.
+
+
+
+1. Tighten the expansion opening nut to the marking.
+
+2. To prevent leakage, around the value + 3 hours (1/4 revolution)
+continue to tighten.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 150 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.31 Replacing the regeneration valve
+
+
+Requirement:
+
+V Side panel on left removed.
+
+V Optionally: Heat exchanger emptied.
+
+V Water drained from the salt dispenser.
+
+
+5.31.1 Removal
+
+
+
+1. Rotate valve anti-clockwise.
+
+2. Pull out valve forwards.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+5.31.2 Remove anchor
+
+
+
+1. Insert a small screwdriver in the valve position
+
+2. Lever the valve insert carefully loosely
+
+3. Remove the valve insert from the regeneration unit
+
+
+Install in reverse sequence.
+
+
+Seite 151 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.31.3 Positioning the armature
+
+
+
+1. Align the marked points.
+
+2. Press valve with spring back into the coil until the valve engages.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 152 von 189
+
+
+
+
+
+
+
+5.32 Replacing the drainage hose
+
+
+
+Requirement:
+
+V Left side panel removed.
+
+5.32.1 Removal
+
+
+1. Loosen the panel catch mechanism.
+
+2. Fold out the panel.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+1. Press drainage hose backwards out of the holder.
+
+2. Remove downwards from the heat exchanger / water inlet.
+
+5.32.2 Installation
+
+
+Is in reverse sequence.
+
+
+Seite 153 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.33 Replacing the supply hose
+
+
+Requirement:
+
+V Left side panel removed.
+
+5.33.1 Removal
+
+
+
+1. Loosen the panel catch mechanism.
+
+2. Flap to the right hand side.
+
+3. Fold out the panel.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+1. Remove electrical connection.
+
+
+Seite 154 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. Open clamp.
+
+2. Remove supply hose from the heat exchanger / water inlet.
+
+5.33.2 Installation
+
+
+Is in reverse sequence.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 155 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.34 Replacing the power module
+
+
+Requirement:
+
+► Right side panel removed.
+
+► Optional liquor reservoir removed.
+
+► Power cord removed from the appliance.
+
+
+5.34.1 Removal
+
+
+
+1. Using a screwdriver, carefully lever the cap to the left and loosen
+the catch.
+
+2. Lift off cap upper section.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+1. Loosen catches and
+
+2. lift off module.
+
+
+Seite 156 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.34.2 Loosen cable harness
+
+
+
+1. Loosen catch and
+
+2. Lift off complete coding frame with plugs.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Coding frames
+
+► The coding frames are a component of the wiring
+harness and remain not on the module.
+
+
+
+Components which come into contact with electro¬
+static voltage will be damaged beyond repair
+
+► Before carrying out any work, apply protective
+system to components susceptible to electrical
+discharge.
+
+
+► Observe measures to protect the components
+suscep-tible to electrical discharge.
+
+
+
+Seite 157 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.34.3 Installation
+
+
+
+1. Insert coding frame into the guide.
+
+2. Press down until the catch clicks into position.
+
+
+
+Plugs
+
+► Respect for tighten the plug within the coding
+frame.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Installation is in reverse sequence. The power module must engage
+audibly into the base pan. Re-attach the splash guard cover.
+
+
+
+Laying of cables
+
+► Cables must always be installed under the cap
+section with water outlet channel..
+
+
+Seite 158 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.35 Replacing base panel and plate
+
+
+5.35.1 Removal
+
+
+Incorrect removal
+
+- ►If the base panel is slackened at the side and
+
+removed, the two holders may break off. If only one
+holder is damaged, the side can be changed, as both
+holders are the same.
+
+► It is recommended to place your feet under the front
+of the appliance to relieve the load on the base
+panel.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+Seite 159 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+The underside of the base panel is secured with 2 catches.
+
+1. Insert a screwdriver into the guides (1) and remove the catch
+mechanism downwards.
+
+2. Remove panel upwards.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+1. Loosen base plate by unscrewing the Torx screws.
+
+2. Lever the plate out of the catches and remove.
+
+
+Seite 160 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.35.2 Installation
+
+
+
+1. Place base plate in the catches
+
+2. Press up and screw together.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+1. Put base panel on top.
+
+2. Press down until it clicks into position.
+
+
+Seite 161 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.36 Replacing non-return valve
+
+
+Requirement:
+
+► Outer door removed
+
+► Base panel and plate removed
+
+► Water removed from pump sump
+
+► Drainage hose removed from pump sump
+
+
+Scratches
+
+^ ► During removal, do not scratch the inside of the
+
+outlet connection with a sharp-edged screwdriver.
+Leaks may occur.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+5.36.1 Removal
+
+
+
+Seite 162 von 189
+
+
+
+
+
+
+
+
+
+
+
+5.36.2 Installation
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 163 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.37 Replacing the Aquasensor
+
+
+Requirement:
+
+► Base panel and base plate removed.
+
+
+
+5.37.1 Removal
+
+1. Loosen catch mechanism.
+
+2. Rotate Aquasensor housing by 90° to the left.
+
+3. Pull out forwards.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+5.37.2 Installation
+
+
+Insert and lock board.
+
+1. Press Aquasensor with board edgewise into the pump sump.
+
+2. Rotate 90° to the right and lock in position.
+
+
+
+Seal
+
+► To facilitate rotating the Aquasensor, the seal can be
+lubricated with Promol or rinse aid.
+
+
+Seite 164 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.38 Folding down rinsing tank
+
+
+The rinsing tank must be folded down all the way from the base pan
+for the following work:
+
+► Replacement of the water softening system.
+
+► Replacement of the pump sump.
+
+► Replacement of the heating pump.
+
+► Replacement of the water points.
+
+5.38.1 Requirements
+
+Remove overflow channel
+Remove drainage hose
+Remove float switch safety system
+Open supply hose grommet
+Remove power module
+
+Remove filling hose of water storage tank (optionally)
+
+Disconnect actuator of water storage tank (optionally)
+
+Disconnect emotion light (optionally)
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+5.38.2 Removing overflow channel
+
+
+
+1. Detach from the upper catch mechanism.
+
+2. Take out of the lower guide.
+
+
+Seite 165 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.38.3 Removing drainage hose
+
+
+Residual water
+
+► When the drainage hose is removed, residual water
+may run out. Catch water or remove from the base
+pan with suction syringe.
+
+
+
+
+1. Press flexible drainage hose upwards out of the fixing.
+
+2. Remove from pump sump.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+5.38.4 Removing float switch safety system
+
+
+
+1. Loosen catches.
+
+2. Remove switch upwards.
+
+
+Seite 166 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.38.5 Opening supply hose grommet (aquasop models)
+
+
+
+1. Loosen the panel catch mechanism.
+
+2. Fold out the panel.
+
+3. Press the hose bushing at a slight angle into the base pan to have
+more clearance to fold down and remove the rinsing tank.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+5.38.6 Opening supply hose grommet (water inlet valve models)
+
+
+
+1. Loosen locking lever.
+
+2. Fold the cover with the inlet hose outward.
+
+3. Remove supply hose.
+
+
+Seite 167 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.38.7 Loosening the tank catch mechanism
+
+
+The rinsing tank is held and locked at the front and rear in guides on
+the base.
+
+The rinsing tank is fixed at the rear on the left and right with sheet-
+metal brackets. These are bent by a plastic lug on the base pan.
+
+
+
+1. Using a screwdriver, straighten sheet-metal brackets.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+1. Using a screwdriver, detach hinge plates at the front side from the
+top of the catch mechanism. To do this, bend in the hinge plate
+catch mechanism.
+
+
+Seite 168 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.38.8 Folding down the rinsing tank
+
+
+Close salt dispenser
+
+► Always check that the salt dispenser cover is
+screwed shut to prevent salt solution from running
+out subsequently when the tank is folded down!
+
+► Protect support surface for the rinsing tank from
+being scratched.
+
+► Tank is seated firmly in the guides and requires only
+a little force to lift it out. To facilitate handling, the
+appliance can be placed on its back and the base
+pan carefully removed.
+
+► In the case of free-standing appliances, ensure that
+the weight does not fall out of the base pan.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+1. Carefully lift rinsing tank upwards.
+
+2. Place rinsing tank towards the rear.
+
+
+Seite 169 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+► If the appliance is on its back and the base pan is removed, ensure
+that the weight does not fall out of free-standing appliances.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+5.38.9 Components on the tank
+
+
+
+In this state the following components/modules which are attached to
+the tank can be replaced:
+
+1. Cable harness
+
+2. Heating pump
+
+3. Power module (not fixed to the tank)
+
+4. Water points with motor and pulse transmitter - optionally
+
+5. Water softening system
+
+6. Pump sump
+
+
+Seite 170 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Replacing pump sump
+
+
+Requirement:
+
+V Rinsing tank folded down
+
+V Heating pump removed
+
+V Water points removed
+
+V Drain pump removed
+
+V Supply pipe removed
+
+5.39.1 Removal
+
+
+
+Risk of injury!
+
+Sharp-edged sheet-metal parts
+
+► The edge of the sheet metal at the opening for
+the pump sump may be sharp-edged!
+
+► Wear gloves.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+Loosen 4 screws (1. to 4.) in the interior container and remove pump
+sump downwards.
+
+
+Seite 171 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.39.2 Installation
+
+
+Ensure that the seal is correctly positioned! Brush with a little Promol
+or rinse aid.
+
+Place pump sump from below directly and without tilting it on
+the container.
+
+Insert and tighten screws in reverse sequence:
+
+1. at rear right
+
+2. at rear left
+
+3. at front left
+
+4. at front right
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+Sequence of screw connections
+
+► Always observe the sequence of the screw
+connections. Leaks may occur.
+
+
+Seite 172 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.40 Replacing heating pump
+
+
+5.40.1 Removing heating pump
+
+Requirement:
+
+Rinsing tank folded down
+
+
+Do not open heating pump.
+
+► The heating pump can be replaced as a whole
+component only. Individual parts are not available.
+
+
+
+1. Detach rubber holder from between pump unit and pump sump.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+1. Using side cutters, loosen the hose clamp on the water points
+connection.
+
+
+Seite 173 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. Carefully remove/rotate heating pump off the water points hose.
+
+2. By gently rotating the heating pump, pull it backwards.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+5.40.2 Installing the heating pump
+
+
+
+Moisten inside of rubber seal with rinse aid.
+
+1. Push heating pump onto the pump sump and
+
+2. press outlet channel into the water points.
+
+
+Seite 174 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Drain pump seal
+
+► The replaced seal for the intake channel must be
+inserted all the way into the housing of the heating
+pump.
+
+
+
+Tighten the hose clamp as illustrated.
+
+► Hose clamp mat. no.: 172272 is required for the re-installation.
+
+► The hose clamp is supplied with the spare parts water points,
+pump sump and heating pump (set).
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+5.40.3 Cleaning the heating pump
+
+
+The heating pump must be cleaned from the outside only. If the
+heating pump is opened, the leak tightness can no longer be
+guaranteed when the heating pump is closed again.
+
+
+Seite 175 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.41 Replacing water points
+
+
+Requirement:
+
+V Rinsing tank folded down
+
+V Circulation pump removed
+
+5.41.1 Removal
+
+
+Loosen the water points
+
+► The water points housing requires effort to turn!
+
+► Wear gloves.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+1. Remove the hose for water storage tank (optionally)
+
+2. Loosen catch mechanism.
+
+3. Rotate water points counter clockwise.
+
+
+Seite 176 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.41.2 Installation
+
+
+
+Brush rubber seal with a little Promol or rinse aid.
+
+1. Position Z-shaped piece of the water points between the two bars
+of the pump sump.
+
+2. Press water points flat on the pump sump.
+
+3. Lock in position by rotating in a clockwise direction.
+
+4. Fix the hose from water storage tank again (optionally)
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 177 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+5.42 Replacing water softening system
+
+
+Requirement:
+
+V Rinsing tank folded down.
+
+
+
+CAUTION
+
+
+Risk of injury!
+
+Sharp-edged sheet parts
+
+The edge of the sheet at the opening for the water
+softening system may be sharp!
+
+
+
+AU-models
+
+Conditional from manufacturing, Australia models
+have partially a "dummy" - water softener without
+softening pellets. The valve is replaced by a blind
+plug.
+
+It is important to ensure that the lid is always
+screwed to the water softener.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+5.42.1 Removal
+
+
+
+1. Loosen plug-and-socket connection on the regeneration valve.
+
+
+Seite 178 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. Salt dispenser cover removed.
+
+2. Loosen salt dispenser nut with special tool mat. no.: 341805.
+Remove water softening system downwards.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+
+5.42.2 Installation
+
+
+
+•'yO'v'jKU
+
+
+
+
+iHc", '■ ■:?
+
+-- ■■. . V "V
+
+
+5 .!"""
+
+'yKS*S$
+
+
+
+
+
+
+Push water softening system from below into the rinsing tank.
+
+1. Tighten salt dispenser nut with special tool mat. no.: 341313.
+
+2. Screw on cover.
+
+
+Seite 179 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.43 Replacing the drain pump
+
+
+Requirement:
+
+V Base panel and plate removed.
+
+V Water drained.
+
+
+
+5.43.1 Removal
+
+
+1. Remove plug.
+
+2. Pull catch mechanism lever (1) for the drain pump forwards.
+
+3. Rotate drain pump clockwise .
+
+4. Remove pump forwards out of the pump sump.
+
+5.43.2 Installation
+
+► Proceed in reverse sequence.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 180 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Counterweight
+
+
+V Rinsing tank folded down
+
+5.44.1 Removal
+
+
+
+A-
+
+
+1. Remove the weight upwards.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+5.44.2 Installation
+
+
+
+1. Check rubber damper is in correct position.
+
+2. Insert weight into the recesses.
+
+
+Seite 181 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.45 Attaching the rinsing tank
+
+
+5.45.1 Attaching the rinsing tank
+
+
+Ensure it is seated correctly
+
+► Ensure that the weight is installed correctly in free¬
+standing appliances.
+
+► If the heat exchanger is mounted on the rinsing tank,
+ensure that the hose connections are clean.
+
+► Do not trap supply and drainage hoses.
+
+► Push water softening system into the guides.
+
+► Protect power module from jamming.
+
+► Protect cable harness from crushing.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+1. Carefully fold the rinsing tank forwards.
+
+2. Insert into the guides.
+
+
+Seite 182 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. Ensure that the connection is faultless without crushing the
+terminals on the heat exchanger.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+5.45.2 Protecting tank catch mechanisms
+
+
+
+1. Using a screwdriver, bend hinge plate catch mechanism outwards.
+
+
+Seite 183 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. Using a screwdriver, bend over sheet-metal brackets.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+5.45.3 Installing the supply hose
+
+
+
+Take the hose bushing out of the base pan.
+
+1. Insert panel.
+
+2. Lock panel.
+
+
+Seite 184 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.45.4 Installing float switch safety system
+
+
+
+1. Press float switch into the catch mechanism of the base plate.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+
+5.45.5 Installing the drainage hose
+
+
+
+1. Push drainage hose into the pump sump.
+
+2. Press flexible drainage hose into the fixing.
+
+
+Insert power module and fix it.
+
+Visual inspection
+
+► Finally a visual check is on possibly gotten
+jammed or wrongly engaged construction
+units to accomplish cables or hoses
+
+► Connect emotionlight and check.
+
+
+
+Seite 185 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.46 Transparent door
+
+
+
+1. Open appliance door.
+
+2. Place transparent door in the appliance and engage at the top in
+the door lock.
+
+Order numbers:
+
+Transparent door 81 cm: 341333
+Transparent door 86 cm: 341334
+Magnet: 341332
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+
+Permanent magnet
+
+► If using the transparent door, a permanent magnet
+must be positioned in the inside door. It is used to
+signal “door closed” to the door contact switch.
+
+The door contact switch responds to the direction
+of the magnetic field.
+
+► If required, turn the permanent magnet until the
+appliance detects the magnetic field correctly.
+
+► If the snap lock is locked manually, the system must
+be released again. To do this, close the door firmly
+
+
+
+20 mm
+
+
+1. Attach suction button with magnet to the upper edge of the inner
+door.
+
+
+Seite 186 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.47 Loading appliance software
+
+
+Requirement:
+
+V UDA with cable and adapters
+
+V Computer
+
+V 1-Service software
+
+
+
+DANGER
+
+
+Exposed live parts
+
+Danger to life caused by electric shock!
+
+► Disconnect the appliance from the power supply.
+
+► Do not touch housing, frame or components.
+
+► Use residual-current-operated circuit-breaker if tests
+have to be conducted with the power on.
+
+
+► Ensure that the resistance of the protective conductor
+does not exceed the standardised values.
+
+
+
+A CAUTION
+
+Voltage peaks when disconnecting/connecting the plug¬
+in contacts
+
+
+The operating module or the Piezo power supply unit
+(optional) will be destroyed by the mains potential on the
+earth cable of the bus system.
+
+► Disconnect the appliance from the power supply before
+disconnecting/connecting plug-in connections.
+
+► Do not connect Y cable to the power module.
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+5.47.1 UDA connection to the operating module in the door
+
+
+
+
+
+
+
+■jtu-
+
+
+Disconnect the appliance from the power supply.
+
+
+1. Connect Y-cable to the operating module.
+
+2. Connect to UDA.
+
+
+Reconnect appliance to the power supply.
+
+
+Seite 187 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.47.2 UDA connection to the power module
+
+
+The UDA connection cable can also be connected directly to the
+power module. The Y-cable must not be used for this connection.
+
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Insert UDA connection cable into the free i-Service/D-Bus 2 connection.
+If both slots are occupied, unplug the lower plug and use this slot. The
+function of the operating module is then retained.
+
+
+5.47.3 Software
+
+
+
+Open iService Software on the computer and load appliance software.
+
+
+
+Main reset
+
+► When flashing is complete, switch off the
+
+appliance and disconnect from the power supply
+
+
+
+Software reset
+
+► After the main reset, a software / programm reset
+must be done in any case.
+
+
+Seite 188 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.48 Technical specifications
+
+
+Power consumption in stand by:
+
+
+Operating panel with push
+buttons:
+
+< 0,1 W
+
+Operating panel with
+Piezoelectronic:
+
+< 0,8 W
+
+Time delay mode, cycle end
+mode & left open mode
+
+Max. 2,5 W
+
+
+Main power voltage range:
+
+
+EU, CH,
+
+GB, BS,
+TH, AU
+
+220-240V
+
+50/60 Hz
+
+UC
+
+120V
+
+60 Hz
+
+BR, MX
+
+127V
+
+60 Hz
+
+JP
+
+200V
+
+50/60Hz
+
+TC
+
+110V
+
+60 Hz
+
+
+155 58300000157604 ara en c-07.02.13
+
+
+Seite 189 von 189
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
